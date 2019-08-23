@@ -1,5 +1,10 @@
 # Favorite Movies
 
+
+![Bollywood movies](https://static.toiimg.com/photo/68114932.cms)
+
+
+
 |Movies|RD|Rating
 |--|--|--|
 | Final destination| 2013|5|
