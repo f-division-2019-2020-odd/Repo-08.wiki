@@ -1,0 +1,6 @@
+### Cup Crushing
+
+## Problem definition
+
+
+
