@@ -11,3 +11,9 @@ Suitable for crushing plastic cups,styrofoam cups
 * Suitable for compressing pet cups, styrofoams etc.
 * The machine uses special hydraulic system, more stable.
 * Safe and reliable.
+*The principle behind this machine is Pascals Law.
+
+
+## Principle:
+Pascals law is a principle in fluid mechanics given by Blaise Pascal that states that a pressure change at any point in a confined incompressible fluid is transmitted throughout the fluid such that the same change occurs everywhere.
+![](https://i.pinimg.com/originals/16/27/2f/16272f4cfeb7b6859cf0026ae874dc8c.jpg)
