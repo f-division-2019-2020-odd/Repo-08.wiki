@@ -3,12 +3,12 @@
 
 
 ### Team members
-1. Vineeth C Johnson
-1. Amruta Bali
-1. Nida J
-1. VenuGopal Kulkarni
+1.  Amruta Bali
+2. Vineet C Johnson
+3.  Nida J
+4.  VenuGopal Kulkarni
 
-### Mentor-Kaushik Sir
+### Mentor-KausAhik Sir
 
 
 
