@@ -11,7 +11,8 @@ A Crushing device holds material between two parallel or tangent solid surfaces,
 ### Features:
 * Suitable for compressing plastic and paper cups.
 * The machine uses special hydraulic system.
-* It is safe and reliable, easy to operate and transport.
+* It is safe and reliable. 
+* Easy to operate and transport.
 * The principle behind this machine is Pascals Law.
 
 
