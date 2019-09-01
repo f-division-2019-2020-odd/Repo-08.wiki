@@ -35,7 +35,7 @@ MA = (the distance over which force is applied) ÷ (the distance over which the 
 
 # Sources that has to be searched for
 
-* ## Hydraulic cup crusher
+ ## * Hydraulic cup crusher
 
 ![](https://www.pitsco.com/sharedimages/product/icongo/iCg_39320CanCrusherDetail.jpg)
 
