@@ -10,7 +10,7 @@
 |8|What do you want to display message as?|Hello customer,please place the cups|Function|
 |9|Do you want any alarm?|Yes,if the limit exceeds need a beep sound|Function|
 |10|Which kind of cups can your machine crush?|only plastic and paper cups|Constraint|
-|11|Should be easy to operate?|Yes|objective|
+|11|Should be easy to operate?|Yes|Objective|
 
 Pair wise comparison Chart(PCC) 
 Priority  among various objectives is set through and then the scores are been calculated.
