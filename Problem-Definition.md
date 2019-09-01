@@ -5,7 +5,7 @@
 |3|What should be the radii of the cup?|2-4 cm only|Contraint|
 |4|What should be the size of your machine?|it should be portable|Objective|
 |5|Is it for a long term usage or short term?|Long term|Objective|
-|6|How many cups can your machine crush?|1- 2|Function|
+|6|How many cups can your machine crush at a time ?|1- 2 cups only|Constraint|
 |7|How long will it take to build your design?|50 days|Constraint|
 |8|What do you want to display message as?|Hello customer,please place the cups|Function|
 |9|Do you want any alarm?|Yes,if the limit exceeds need a beep sound|Function|
