@@ -47,6 +47,9 @@ A machine system of syringes, tubing, and three-way valves, you can build the Cr
 
 ![](https://5.imimg.com/data5/MR/AO/MY-41203889/paper-cup-wastage-crusher-500x500.jpg)
 
+https://cdn.instructables.com/F45/GM0D/IWCFE010/F45GM0DIWCFE010.LARGE.jpg?auto=webp&frame=1&width=933&height=1024&fit=bounds
+
+
 
 
 
