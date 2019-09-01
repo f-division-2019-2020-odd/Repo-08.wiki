@@ -6,10 +6,10 @@ _A canteen is planning to send its used cups to recycled plant.The cups need to 
 A Crushing device holds material between two parallel or tangent solid surfaces, and apply sufficient force to bring the surfaces together to generate enough energy within the material being crushed so that its molecules separate or change alignment in relation to (deformation), each other.This device aims at the 3R's .This machine is simple, manually-fed with screens, conveyors, crushers and separators.
 
 ### Scope
- For crushing plastic and paper cups.
+ For crushing plastic and paper cups in factories, industries etc. 
 
 ### Features:
-* Suitable for compressing pet cups, styrofoams etc.
+* Suitable for compressing plastic and paper cups.
 * The machine uses special hydraulic system, more stable.
 * Safe and reliable.
 *The principle behind this machine is Pascals Law.
