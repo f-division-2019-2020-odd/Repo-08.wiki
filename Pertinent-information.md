@@ -44,9 +44,9 @@ A machine system of syringes, tubing, and three-way valves, you can build the Cr
 
 # Other related sources
 ##  * Paper cup wastage crusher
-
 ![](https://5.imimg.com/data5/MR/AO/MY-41203889/paper-cup-wastage-crusher-500x500.jpg)
 
+## *Arduino Powered Dixie Cup Crusher
 ![](https://cdn.instructables.com/F45/GM0D/IWCFE010/F45GM0DIWCFE010.LARGE.jpg?auto=webp&width=1024&height=1024&fit=bounds)
 
 
