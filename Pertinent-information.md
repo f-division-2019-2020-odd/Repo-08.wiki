@@ -18,6 +18,13 @@ A Crushing device holds material between two parallel or tangent solid surfaces,
 
 ## Principle:
 Pascals law is a principle in fluid mechanics given by Blaise Pascal that states that a pressure change at any point in a confined incompressible fluid is transmitted throughout the fluid such that the same change occurs everywhere.
+
+Pascal's Law and Mechanical Advantage ----Pascal's law allows forces to be multiplied.
+
+Generally, the mechanical advantage is calculated as:
+
+MA = (the distance over which force is applied) ÷ (the distance over which the load is moved)
+
 ![](https://i.pinimg.com/originals/16/27/2f/16272f4cfeb7b6859cf0026ae874dc8c.jpg)
 
 #  1.Sources that has to be searched for.
