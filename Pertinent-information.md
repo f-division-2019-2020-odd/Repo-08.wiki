@@ -31,6 +31,7 @@ MA = (the distance over which force is applied) ÷ (the distance over which the 
 * Syringes
 * Rectangle shaped framework with square shaped piston
 * Flexible pipes
+* 3-way valves
 
 # Sources that has to be searched for.
 
