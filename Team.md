@@ -8,7 +8,7 @@
 3.  Nida J
 4.  VenuGopal Kulkarni
 
-### Mentor-KausAhik Sir
+### # Mentor-Kaushik Sir
 
 
 
