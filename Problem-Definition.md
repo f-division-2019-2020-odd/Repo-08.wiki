@@ -1,4 +1,4 @@
-|sl no|Question|Answer|objective,Function,Constraint|
+|sl no|Question|Answer|Objective,Function,Constraint|
 |--|--|--|--|
 |1|What task must your machine perform?|It should crush cups|Function|
 |2|What should be the height of cups that your machine can crush?|3-10 cm only |Constraint|
@@ -6,7 +6,7 @@
 |4|What should be the size of your machine?|it should be portable|Objective|
 |5|Is it for a long term usage or short term?|Long term|Objective|
 |6|How many cups can your machine crush at a time ?|1- 2 cups only|Constraint|
-|7|How long will it take to build your design?|50 days|Constraint|
+|7|How long will it take to build your design?|30 days|Objective|
 |8|What do you want to display message as?|Hello customer,please place the cups|Function|
 |9|Do you want any alarm?|Yes,if the limit exceeds need a beep sound|Function|
 |10|Which kind of cups can your machine crush?|only plastic and paper cups|Constraint|
