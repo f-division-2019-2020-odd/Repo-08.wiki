@@ -1,4 +1,4 @@
-|sl no|Questions such as|Requirements|Objective,Function,Constraint|
+|Sl no.|Questions such as|Requirements|Objective,Function,Constraint|
 |--|--|--|--|
 |1|What task should your machine perform?|It should crush cups|Function|
 |2|What should be the height of cups that your machine can crush?|3-10 cm  |Objective|
