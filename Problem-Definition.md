@@ -5,12 +5,17 @@
 |3|What should be the radii of the cup?|2-4 cm |Objective|
 |4|What should be the size of your machine?|portable|Objective|
 |5|Is it for a long term usage or short term?|Long term|Objective|
-|6|How many cups should your machine crush at a time ?|1- 4 cups|Constraint|
+|6|How many cups should your machine crush at a time?|1- 3 cups|Constraint|
 |7|What do you want to display message as?|Hello customer,please place the cups|Objective|
 |8|Do you want any alarm?|Yes,if the limit exceeds need a beep sound|Constraint|
 |9|Which kind of cups should your machine crush?|plastic and paper cups|Function|
 |10|Should it be easy to operate?|Yes|Objective|
-|11|Automatic, semiautomatic or manual working ?| Manual|Function|
+|11|Automatic, semiautomatic or manual working?|Manual|Function|
+|12|What materials should be used to build the machine?| Objective|
+|13|In how many days do you want the machine to get ready?|Within 30 days|Constraint|
+|14|How long do you want the machine to perform?| At-least 3 hours|Constraint|
+|15|Should your machine be mobile or standstill?| Standstill|Function| 
+|16|What should be the price range of the machine?| Should not exceed Rs.1500|Constraint| 
 
 Pair wise comparison Chart(PCC) 
 Priority  among various objectives is set through and then the scores are been calculated.
@@ -19,5 +24,24 @@ Priority  among various objectives is set through and then the scores are been c
 |--|--|--|--|--|--|
 |Efficient|****|1|1|1|3|
 |Durable|0|****|1|1|2|
-|Ease of use|0|0|****|0|0|
-|Compatible|0|0|1|****|1|
+|Ease of use|0|0|****|1|1|
+|Compatible|0|0|0|****|0|
+
+Rank of objectives in order of decreasing value of importance:-
+1.Efficient
+2.Durable
+3.Ease of use
+4.Compatible
+
+Problem definition version 1.1
+Objectives:-
+Design a cup crushing machine which crushes used plastic and paper cups in a canteen. The machine should be made of light weight materials so that it is easy to handle and transport.
+
+Identify constraints
+1. Cost should not exceed Rs.1500.
+2. Should crush 1-3 cups at a time.
+3. Should be built within 30 days.
+4. Should perform for at-least 3 hours.
+
+Problem definition version 1.2
+In a canteen there is a need of a cup crushing machine which crushes plastic and paper cups, which should be efficient, durable, easy to use, compatible and made of light weight materials. The cost of the machine should not exceed Rs.1500, should perform for at-least 3 hours, should crush 1-3 cups at a time. The machine should be built within 30 days.
