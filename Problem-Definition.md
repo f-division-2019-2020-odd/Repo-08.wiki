@@ -49,7 +49,7 @@ Design a cup crushing machine which crushes used plastic and paper cups in a can
 In a canteen there is a need of a cup crushing machine which crushes plastic and paper cups, which should be efficient, durable, easy to use, compatible and made of light weight materials. The cost of the machine should not exceed Rs.1500, should perform for at-least 3 hours, should crush 1-3 cups at a time. The machine should be built within 30 days.
 
 ## Establish functions
-1. Manually controlled using syringes.
+1. Manually controlled.
 1. Crushes plastic and paper cups
 1. Displays "Hello customer, please place the cups". 
 1. The machine can standstill (except the piston which should move to crush the cups).
