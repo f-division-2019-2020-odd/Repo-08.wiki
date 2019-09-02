@@ -6,7 +6,7 @@
 |4|What should be the size of your machine?|portable|Objective|
 |5|Is it for a long term usage or short term?|Long term|Objective|
 |6|How many cups should your machine crush at a time ?|1- 4 cups|Constraint|
-|8|What do you want to display message as?|Hello customer,please place the cups|Constraint|
+|8|What do you want to display message as?|Hello customer,please place the cups|Objective|
 |9|Do you want any alarm?|Yes,if the limit exceeds need a beep sound|Constraint|
 |10|Which kind of cups should your machine crush?|plastic and paper cups|Function|
 |11|Should it be easy to operate?|Yes|Objective|
