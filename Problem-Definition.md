@@ -7,15 +7,14 @@
 |5|Is it for a long term usage or short term?|Long term|Objective|
 |6|How many cups should your machine crush at a time?|1- 3 cups|Constraint|
 |7|What do you want to display message as?|Hello customer,please place the cups|Function|
-|8|Do you want any alarm?|Yes,if the limit exceeds need a beep sound|Constraint|
-|9|Which kind of cups should your machine crush?|plastic and paper cups|Function|
-|10|Should it be easy to operate?|Yes|Objective|
-|11|Automatic, semiautomatic or manual working?|Manual|Function|
-|12|What materials should be used to build the machine?| Objective|
-|13|In how many days do you want the machine to get ready?|Within 30 days|Constraint|
-|14|How long do you want the machine to perform?| At-least 3 hours|Constraint|
-|15|Should your machine be mobile or standstill?| Standstill|Function| 
-|16|What should be the price range of the machine?| Should not exceed Rs.1500|Constraint| 
+|8|Which kind of cups should your machine crush?|plastic and paper cups|Function|
+|9|Should it be easy to operate?|Yes|Objective|
+|10|Automatic, semiautomatic or manual working?|Manual|Function|
+|11|What materials should be used to build the machine?| Objective|
+|12|In how many days do you want the machine to get ready?|Within 30 days|Constraint|
+|13|How long do you want the machine to perform?| At-least 3 hours|Constraint|
+|14|Should your machine be mobile or standstill?| Standstill|Function| 
+|15|What should be the price range of the machine?| Should not exceed Rs.1500|Constraint| 
 
 Pair wise comparison Chart(PCC) 
 Priority  among various objectives is set through and then the scores are been calculated.
