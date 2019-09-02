@@ -32,15 +32,18 @@ Rank of objectives in order of decreasing value of importance:-
 1. Ease of use
 1. Compatible
 
-Problem definition version 1.1
-Objectives:-
+# Problem definition version 1.1
+## Objectives:-
 Design a cup crushing machine which crushes used plastic and paper cups in a canteen. The machine should be made of light weight materials so that it is easy to handle and transport.
 
-Identify constraints
+
+
+## Identify constraints
 1. Cost should not exceed Rs.1500.
 2. Should crush 1-3 cups at a time.
 3. Should be built within 30 days.
 4. Should perform for at-least 3 hours.
 
-Problem definition version 1.2
+# Problem definition version 1.2
 In a canteen there is a need of a cup crushing machine which crushes plastic and paper cups, which should be efficient, durable, easy to use, compatible and made of light weight materials. The cost of the machine should not exceed Rs.1500, should perform for at-least 3 hours, should crush 1-3 cups at a time. The machine should be built within 30 days.
+
