@@ -11,8 +11,7 @@
 |9|Should it be easy to operate?|Yes|Objective|
 |10|Automatic, semiautomatic or manual working?|Manual|Function|
 |11|What materials should be used to build the machine?|Light weight materials|Objective|
-|12|In how many days do you want the machine to get ready?|Within 30 days|Constraint|
-|13|Should your machine be mobile or standstill?| Standstill|Function| 
+|12|Should your machine be mobile or standstill?| Standstill|Function| 
  
 
 
