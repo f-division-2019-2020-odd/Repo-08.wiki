@@ -27,10 +27,10 @@ Priority  among various objectives is set through and then the scores are been c
 |Compatible|0|0|0|****|0|
 
 Rank of objectives in order of decreasing value of importance:-
-1.Efficient
-2.Durable
-3.Ease of use
-4.Compatible
+1. 1.Efficient
+1. 2.Durable
+1. 3.Ease of use
+1. 4.Compatible
 
 Problem definition version 1.1
 Objectives:-
