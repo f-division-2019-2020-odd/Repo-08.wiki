@@ -13,7 +13,7 @@
 |11|What materials should be used to build the machine?|Light weight materials|Objective|
 |12|In how many days do you want the machine to get ready?|Within 30 days|Constraint|
 |13|Should your machine be mobile or standstill?| Standstill|Function| 
-|14|What should be the price range of the machine?| Should not exceed Rs.1500|Constraint| 
+ 
 
 
 Pair wise comparison Chart(PCC) 
@@ -44,7 +44,7 @@ Design a cup crushing machine which crushes used plastic and paper cups in a can
 3. Should be built within 30 days.
 
 # Problem definition version 1.2
-In a canteen there is a need of a cup crushing machine which crushes plastic and paper cups, which should be efficient, durable, easy to use, compatible and made of light weight materials. The cost of the machine should not exceed Rs.1500, should crush 1-3 cups at a time. The machine should be built within 30 days.
+In a canteen there is a need of a cup crushing machine which crushes plastic and paper cups, which should be efficient, durable, easy to use, compatible and made of light weight materials. The machine should crush 1-3 cups at a time. The machine should be built within 30 days.
 
 ## Establish functions
 1. Manually controlled.
