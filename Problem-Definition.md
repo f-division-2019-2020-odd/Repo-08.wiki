@@ -6,11 +6,11 @@
 |4|What should be the size of your machine?|portable|Objective|
 |5|Is it for a long term usage or short term?|Long term|Objective|
 |6|How many cups should your machine crush at a time ?|1- 4 cups|Constraint|
-|8|What do you want to display message as?|Hello customer,please place the cups|Objective|
-|9|Do you want any alarm?|Yes,if the limit exceeds need a beep sound|Constraint|
-|10|Which kind of cups should your machine crush?|plastic and paper cups|Function|
-|11|Should it be easy to operate?|Yes|Objective|
-|12|Automatic, semiautomatic or manual working ?| Manual|Function|
+|7|What do you want to display message as?|Hello customer,please place the cups|Objective|
+|8|Do you want any alarm?|Yes,if the limit exceeds need a beep sound|Constraint|
+|9|Which kind of cups should your machine crush?|plastic and paper cups|Function|
+|10|Should it be easy to operate?|Yes|Objective|
+|11|Automatic, semiautomatic or manual working ?| Manual|Function|
 
 Pair wise comparison Chart(PCC) 
 Priority  among various objectives is set through and then the scores are been calculated.
