@@ -26,11 +26,6 @@ MA = (the distance over which force is applied) ÷ (the distance over which the 
 
 ![](https://i.pinimg.com/originals/16/27/2f/16272f4cfeb7b6859cf0026ae874dc8c.jpg)
 
-# Materials
-* Syringes
-* Rectangle shaped framework with square shaped piston
-* Flexible pipes
-* 3-way valves
 
 # Sources that has to be searched for
 
