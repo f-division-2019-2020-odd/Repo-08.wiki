@@ -8,7 +8,7 @@
 |6|How many cups should your machine crush at a time ?|1- 3 cups|Constraint|
 |8|What do you want to display message as?|Hello customer,please place the cups|Constraint|
 |9|Do you want any alarm?|Yes,if the limit exceeds need a beep sound|Constraint|
-|10|Which kind of cups should your machine crush?|only plastic and paper cups|Function|
+|10|Which kind of cups should your machine crush?|plastic and paper cups|Function|
 |11|Should it be easy to operate?|Yes|Objective|
 |12|Automatic, semiautomatic or manual working ?| Manual|Function|
 
