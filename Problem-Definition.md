@@ -16,6 +16,7 @@
 |14|Should your machine be mobile or standstill?| Standstill|Function| 
 |15|What should be the price range of the machine?| Should not exceed Rs.1500|Constraint| 
 
+
 Pair wise comparison Chart(PCC) 
 Priority  among various objectives is set through and then the scores are been calculated.
 
@@ -47,3 +48,11 @@ Design a cup crushing machine which crushes used plastic and paper cups in a can
 # Problem definition version 1.2
 In a canteen there is a need of a cup crushing machine which crushes plastic and paper cups, which should be efficient, durable, easy to use, compatible and made of light weight materials. The cost of the machine should not exceed Rs.1500, should perform for at-least 3 hours, should crush 1-3 cups at a time. The machine should be built within 30 days.
 
+## Establish Functions
+Manually controlled using syringes.
+Crushes plastic and paper cups
+Displays "Hello customer, please place the cups". 
+The machine can standstill (except the piston which should move to crush the cups).
+
+# Problem definition version 1.3
+Design a manually controlled cup crushing machine of portable size to crush plastic and paper cups. The machine should be efficient, durable, easy to use, compatible and made of light weight materials. The cost of the machine should not exceed Rs.1500, should perform for at-least 3 hours, should crush 1-3 cups at a time. The additional features of the machine includes display of a message and the ability to standstill(except the piston). The cost of the machine should not exceed Rs.1500. 
