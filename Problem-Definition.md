@@ -38,8 +38,7 @@ Design a cup crushing machine which crushes used plastic and paper cups in a can
 
 
 ## Identify constraints
-1.  Should crush 1-3 cups at a time.
-
+ Should crush 1-3 cups at a time.
 
 # Problem definition version 1.2
 In a canteen there is a need of a cup crushing machine which crushes plastic and paper cups, which should be efficient, durable, easy to use, compatible and made of light weight materials. The machine should crush 1-3 cups at a time. The machine should be built within 30 days.
