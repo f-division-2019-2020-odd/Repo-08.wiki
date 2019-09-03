@@ -15,6 +15,16 @@
 |13|What should be the time limit for the machine to be built?| within 30 days|Constraint| 
 |14|What budget do you expect for the machine| should not exceed Rs.1500|Constraint|
 
+
+## Objectives
+1. The machine must crush cups of radii 2-4 cm and height 3-10 cm.
+1.  It should be portable in  size.
+1.  The machine must be efficient.
+1.  It should be durable.
+1.  It should be easy to use.
+1.  It should be compatible
+1.  The machine must be light weight.
+
 Pair wise comparison Chart(PCC) 
 Priority  among various objectives is set through and then the scores are been calculated.
 
@@ -32,8 +42,9 @@ Rank of objectives in order of decreasing value of importance:-
 1. Compatible
 
 # Problem definition version 1.1
-## Objectives:-
 Design a cup crushing machine which crushes used plastic and paper cups in a canteen. The machine should be made of light weight materials so that it is easy to handle and transport.
+
+
 
 
 
