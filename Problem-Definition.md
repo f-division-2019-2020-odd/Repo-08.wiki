@@ -16,7 +16,7 @@
 |14|What budget do you expect for the machine| should not exceed Rs.1500|Constraint|
 
 
-## Objectives
+## 1.1 Objectives
 1. The machine must crush cups of radii 2-4 cm and height 3-10 cm.
 1.  It should be portable in  size.
 1.  The machine must be efficient.
@@ -25,7 +25,7 @@
 1.  It should be compatible.
 1.  The machine must be light weight.
 
-Pair wise comparison Chart(PCC) 
+## 1.2 Pair wise comparison Chart(PCC) 
 Priority  among various objectives is set through and then the scores are been calculated.
 
 |Objective|Efficient|Durable|Ease of use|Compatible|Score|
@@ -41,6 +41,8 @@ Rank of objectives in order of decreasing value of importance:-
 1. Ease of use
 1. Compatible
 
+Based on information gathered through interaction with client,intial survey and completing phase 1.1 the problem definition is formulated as follows.
+
 # Problem definition version 1.1
 Design a cup crushing machine which crushes used plastic and paper cups in a canteen. The machine should be made of light weight materials so that it is easy to handle and transport.
 
@@ -48,7 +50,7 @@ Design a cup crushing machine which crushes used plastic and paper cups in a can
 
 
 
-## Identify constraints
+## 1.3 Identify constraints
 1.  Should crush 1-3 cups at a time.
 1.  Cost of the machine should not exceed Rs.1500.
 1.  The machine must be built within 30 days.
@@ -56,7 +58,7 @@ Design a cup crushing machine which crushes used plastic and paper cups in a can
 # Problem definition version 1.2
 In a canteen there is a need of a cup crushing machine which crushes plastic and paper cups, which should be efficient, durable, easy to use, compatible and made of light weight materials. The machine should crush 1-3 cups at a time. The machine should be built within 30 days. The cost of the machine should not exceed Rs.1500.
 
-## Establish functions
+## 1.3 Establish functions
 1. Manually controlled.
 1. Crushes plastic and paper cups
 1. Displays "Hello customer, please place the cups". 
