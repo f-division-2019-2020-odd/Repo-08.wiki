@@ -22,7 +22,7 @@
 1.  The machine must be efficient.
 1.  It should be durable.
 1.  It should be easy to use.
-1.  It should be compatible
+1.  It should be compatible.
 1.  The machine must be light weight.
 
 Pair wise comparison Chart(PCC) 
