@@ -1,7 +1,6 @@
 |Sl no.|Questions such as|Requirements|Objective,Function,Constraint|
 |--|--|--|--|
 |1|What task should your machine perform?|It should crush cups|Function|
-|2|What should 
 |3|What should be the radii of the cup?|2-4 cm |Objective|
 |4|What should be the size of your machine?|portable|Objective|
 |5|Is it for a long term usage or short term?|Long term|Objective|
