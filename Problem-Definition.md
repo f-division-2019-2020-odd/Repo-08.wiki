@@ -8,7 +8,7 @@
 |7|What do you want to display message as?|Hello customer,please place the cups|Function|
 |8|Which kind of cups should your machine crush?|plastic and paper cups|Function|
 |9|Should it be easy to operate?|Yes|Objective|
-|10|Automatic, semiautomatic or manual working?|Manual|Function|
+|10|Automatic, semiautomatic or manual working?|automatic|Function|
 |11|What materials should be used to build the machine?|Light weight materials|Objective|
 |12|Should your machine be mobile or standstill?| Standstill|Function| 
 |13|What should be the time limit for the machine to be built?| within 30 days|Constraint| 
