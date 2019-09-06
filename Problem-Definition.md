@@ -12,6 +12,10 @@
 
 
 ## 1.1 Objectives
+Cost efficient
+
+
+
 
 ## 1.2 Pair wise comparison Chart(PCC) 
 Priority  among various objectives is set through and then the scores are been calculated.
