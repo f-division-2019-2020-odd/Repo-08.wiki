@@ -4,7 +4,7 @@
 |2|What should be the size of your machine?|portable|Objective|
 |3|Is it for a long term usage or short term?|Long term|Objective|
 |4|How many cups should your machine crush at a time?|1- 3 cups|Constraint|
-|5|How do you want to alert the user?|With a beep||Objective|
+|5|How do you want to alert the user?|With a beep|Objective|
 |6|Which kind of cups should your machine crush?|plastic and paper cups|Objective|
 |7|Automatic, semiautomatic or manual working?|automatic|Objective|
 |8|What should be the time limit for the machine to be built?| within 4 to 5 months|Constraint| 
