@@ -12,10 +12,10 @@
 
 
 ## 1.1 Objective 
- Cost efficient
- Automatic
- Portable
- User friendly(easy to operate,easy to carry)
+#  Cost efficient
+#  Automatic
+#  Portable
+#  User friendly(easy to operate,easy to carry)
 
 
 
