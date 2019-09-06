@@ -1,18 +1,14 @@
 |Sl no.|Questions such as|Requirements|Objective,Function,Constraint|
 |--|--|--|--|
 |1|What task should your machine perform?|It should crush cups|Function|
-|3|What should be the radii of the cup?|2-4 cm |Objective|
 |4|What should be the size of your machine?|portable|Objective|
 |5|Is it for a long term usage or short term?|Long term|Objective|
 |6|How many cups should your machine crush at a time?|1- 3 cups|Constraint|
-|7|What do you want to display message as?|Hello customer,please place the cups|Function|
+|7|How do you want to alert the user?|With a beep||Objective|
 |8|Which kind of cups should your machine crush?|plastic and paper cups|Function|
-|9|Should it be easy to operate?|Yes|Objective|
-|10|Automatic, semiautomatic or manual working?|automatic|Function|
-|11|What materials should be used to build the machine?|Light weight materials|Objective|
-|12|Should your machine be mobile or standstill?| Standstill|Function| 
-|13|What should be the time limit for the machine to be built?| within 30 days|Constraint| 
-|14|What budget do you expect for the machine| should not exceed Rs.1500|Constraint|
+|10|Automatic, semiautomatic or manual working?|automatic|Objective|
+|13|What should be the time limit for the machine to be built?| within 4 to 5 months|Constraint| 
+
 
 
 ## 1.1 Objectives
