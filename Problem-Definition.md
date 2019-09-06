@@ -12,13 +12,6 @@
 
 
 ## 1.1 Objectives
-1. The machine must crush cups of radii 2-4 cm and height 3-10 cm.
-1.  It should be portable in  size.
-1.  The machine must be efficient.
-1.  It should be durable.
-1.  It should be easy to use.
-1.  It should be compatible.
-1.  The machine must be light weight.
 
 ## 1.2 Pair wise comparison Chart(PCC) 
 Priority  among various objectives is set through and then the scores are been calculated.
