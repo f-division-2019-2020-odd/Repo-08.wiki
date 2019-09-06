@@ -23,7 +23,7 @@
 ## 1.2 Pair wise comparison Chart(PCC) 
 Priority  among various objectives is set through and then the scores are been calculated.
 
-|Objective|Efficient|Durable|Ease of use|Compatible|Score|
+|Objective|Atomatic|Portable|Cost efficient|User friednly|Score|
 |--|--|--|--|--|--|
 |Automatic|****|1|1|1|3|
 |Portable|0|****|1|1|2|
