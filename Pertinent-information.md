@@ -9,41 +9,12 @@ A Crushing device holds material between two parallel or tangent solid surfaces,
  For crushing various cups in factories, industries, restaurants, cafeteria etc. 
 
 # Features:
-* Suitable for crushing various cups.
-* The machine uses special hydraulic system. 
+* Suitable for crushing various cups. 
 * Easy to operate and transport.
-* The principle behind this machine is Pascals Law.
-
-
-# Principle:
-Pascals law is a principle in fluid mechanics given by Blaise Pascal that states that a pressure change at any point in a confined incompressible fluid is transmitted throughout the fluid such that the same change occurs everywhere.
-
-Pascal's Law and Mechanical Advantage ----Pascal's law allows forces to be multiplied.
-
-Generally, the mechanical advantage is calculated as:
-
-MA = (the distance over which force is applied) ÷ (the distance over which the load is moved)
-
-![](https://i.pinimg.com/originals/16/27/2f/16272f4cfeb7b6859cf0026ae874dc8c.jpg)
-
-
-### Components
-1. Syringes
-1. Rectangular framework with square shaped piston
-1. Flexible pipes
-1. 3 way valves
 
 
 # Sources that has to be searched for
 
- ## * Hydraulic cup crusher
-
-![](https://www.pitsco.com/sharedimages/product/icongo/iCg_39320CanCrusherDetail.jpg)
-
-
-A machine system of syringes, tubing, and three-way valves, you can build the Crusher, a mini version of a four-post hydraulic press similar to those found in manufacturing and testing facilities around the world.A fluid running through tubing and syringes, it easily crushes paper cups, and other items. Two tubes – one to take up the water and the other to return it – rest in a cup of water. Pumping the small syringe forces fluid through the tubes and to the four larger syringes, creating a lot of force from a little input.
-
-# Other related sources
 ##  * Paper cup wastage crusher
 ![](https://5.imimg.com/data5/MR/AO/MY-41203889/paper-cup-wastage-crusher-500x500.jpg)
 
