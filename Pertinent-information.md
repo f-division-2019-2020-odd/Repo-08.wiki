@@ -21,7 +21,7 @@ A Crushing device holds material between two parallel or tangent solid surfaces,
 ## *Arduino Powered Dixie Cup Crusher
 ![](https://cdn.instructables.com/F45/GM0D/IWCFE010/F45GM0DIWCFE010.LARGE.jpg?auto=webp&width=1024&height=1024&fit=bounds)
 
-
+https://youtu.be/ruYDPOEJBAs
 
 
 
