@@ -31,16 +31,16 @@ Priority  among various objectives is set through and then the scores are been c
 |User friendly|0|0|0|****|0|
 
 Rank of objectives in order of decreasing value of importance:-
-Automatic
-Portable
-Cost efiicient
-User friendly
+1. Automatic
+1. Portable
+1. Cost efficient
+1. User friendly
 
 
 
 
 
-Based on information gathered through interaction with client,intial survey and completing phase 1.1 the problem definition is formulated as follows.
+Based on information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows.
 
 # Problem definition version 1.1
 Design a cup crushing machine which crushes used plastic and paper cups in a canteen. The machine should automatic,portable,cost efficient and user friendly.
