@@ -12,10 +12,10 @@
 
 
 ## 1.1 Objective 
-#  Cost efficient
-#  Automatic
-#  Portable
-#  User friendly(easy to operate,easy to carry)
+1. Cost efficient
+1. Automatic
+1. Portable
+1. User friendly(easy to operate,easy to carry)
 
 
 
@@ -23,7 +23,7 @@
 ## 1.2 Pair wise comparison Chart(PCC) 
 Priority  among various objectives is set through and then the scores are been calculated.
 
-|Objective|Atomatic|Portable|Cost efficient|User friednly|Score|
+|Objective|Automatic|Portable|Cost efficient|User friendly|Score|
 |--|--|--|--|--|--|
 |Automatic|****|1|1|1|3|
 |Portable|0|****|1|1|2|
