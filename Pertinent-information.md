@@ -13,7 +13,7 @@ A Crushing device holds material between two parallel or tangent solid surfaces,
 * Easy to operate and transport.
 
 
-# Sources that has to be searched for
+# Sources searched
 
 ##  * Paper cup wastage crusher
 ![](https://5.imimg.com/data5/MR/AO/MY-41203889/paper-cup-wastage-crusher-500x500.jpg)
