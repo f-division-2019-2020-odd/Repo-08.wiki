@@ -59,10 +59,10 @@ Design a cup crushing machine which crushes used plastic and paper cups in a can
 
 
 ## 1.3 Establish functions
- Crushing the cups
- Indication(buzzer or alert message)
- Intake of cups
- Dispensing the crushed cups in the dispenser.
+1.  Crushing the cups
+1.  Indication(buzzer or alert message)
+1.  Intake of cups
+1.  Dispensing the crushed cups in the dispenser.
 
 
 # Problem definition version 1.3
