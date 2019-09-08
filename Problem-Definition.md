@@ -9,7 +9,7 @@
 |7|Automatic, semiautomatic or manual working?|Automatic|Objective|
 |8|What should be the time limit for the machine to be built?|Within 4 months|Constraint| 
 |9|What should be the time taken to crush the cups?|5-10 seconds|Constraint|
-|10|What should be the power supply, battery or electricity?|Both|Function|
+|10|What should be used for the power supply, battery or electricity?|Both|Function|
 |11|Should it display the number of cups crushed?|Yes|Function|
 
 ## 1.1 Objective 
