@@ -25,7 +25,7 @@ A Crushing device holds material between two parallel or tangent solid surfaces,
 ![](https://cdn.instructables.com/F45/GM0D/IWCFE010/F45GM0DIWCFE010.LARGE.jpg?auto=webp&width=1024&height=1024&fit=bounds)
 
 ## Shredding machine
-![]https://user-images.githubusercontent.com/54404469/64132588-775ced00-cdee-11e9-97e3-579ada4c4fab.png
+![](https://user-images.githubusercontent.com/54404469/64132588-775ced00-cdee-11e9-97e3-579ada4c4fab.jpg)
 
 # Video of examples 
 https://youtu.be/ruYDPOEJBAs
