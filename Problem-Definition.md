@@ -1,13 +1,13 @@
 |Sl no.|Questions such as|Requirements|Objective,Function,Constraint|
 |--|--|--|--|
 |1|What task should your machine perform?|It should crush cups|Function|
-|2|What should be the size of your machine?|portable|Objective|
+|2|What should be the size of your machine?|Portable|Objective|
 |3|Is it for a long term usage or short term?|Long term|Objective|
 |4|How many cups should your machine crush at a time?|1- 3 cups|Constraint|
-|5|How do you want to alert the user?|With a beep|Objective|
-|6|Which kind of cups should your machine crush?|plastic and paper cups|Objective|
-|7|Automatic, semiautomatic or manual working?|automatic|Objective|
-|8|What should be the time limit for the machine to be built?|within 4 months|Constraint| 
+|5|How do you want the machine to alert the user?|With a beep or buzzer sound|Function|
+|6|Which kind of cups should your machine crush?|Plastic and paper cups|Objective|
+|7|Automatic, semiautomatic or manual working?|Automatic|Objective|
+|8|What should be the time limit for the machine to be built?|Within 4 months|Constraint| 
 |9|What should be the time taken to crush the cups?|5-10 seconds|Constraint|
 |10|What should be the power supply, battery or electricity?|Both|Function|
 |11|Should it display the number of cups crushed?|Yes|Function|
@@ -16,28 +16,27 @@
 1. Cost effective
 1. Automatic
 1. Portable
-1. User friendly(easy to operate, easy to carry)
+1. Non lethal
 1. Should crush plastic and paper cups.
 1. Should be applicable for long term usage.
-1. Should alert user with a beep sound.
 
 
 
 ## 1.2 Pair wise comparison Chart(PCC) 
 Priority  among various objectives is set through and then the scores are been calculated.
 
-|Objective|Automatic|Portable|Cost efficient|User friendly|Score|
+|Objective|Automatic|Portable|Cost efficient|Non lethal|Score|
 |--|--|--|--|--|--|
-|Automatic|****|1|1|1|3|
-|Portable|0|****|1|1|2|
-|Cost effective|0|0|****|1|1|
-|User friendly|0|0|0|****|0|
+|Automatic|****|1|1|0|2|
+|Portable|0|****|1|0|1|
+|Cost effective|0|0|****|0|0|
+|Non lethal|1|1|1|****|3|
 
 Rank of objectives in order of decreasing value of importance:-
+1. Non lethal
 1. Automatic
 1. Portable
 1. Cost effective
-1. User friendly
 
 
 
