@@ -65,7 +65,7 @@ Design a cup crushing machine which crushes used plastic and paper cups in a can
 ## 1.3 Establish functions
 1.  Crushing the cups
 1.  Makes a beep or buzzer sound to alert the user.
-1.  Intake of cups
+1.  The cups should be automatically placed in the machine.
 1.  Powered by battery as well as electricity.
 1.  Dispensing the crushed cups in the dispenser.
 1.  Use of sensors to detect the presence of cups and initiate the process of crushing.
