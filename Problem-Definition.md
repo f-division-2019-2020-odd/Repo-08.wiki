@@ -7,15 +7,16 @@
 |5|How do you want to alert the user?|With a beep|Objective|
 |6|Which kind of cups should your machine crush?|plastic and paper cups|Objective|
 |7|Automatic, semiautomatic or manual working?|automatic|Objective|
-|8|What should be the time limit for the machine to be built?| within 4 to 5 months|Constraint| 
-
+|8|What should be the time limit for the machine to be built?|within 4 months|Constraint| 
+|9|What should be the time taken to crush the cups?|5-10 seconds|Constraint|
+|10|What should be the power supply, battery or electric current?|Both|Function|
 
 
 ## 1.1 Objective 
 1. Cost efficient
 1. Automatic
 1. Portable
-1. User friendly(easy to operate,easy to carry)
+1. User friendly(easy to operate, easy to carry)
 
 
 
@@ -53,6 +54,7 @@ Design a cup crushing machine which crushes used plastic and paper cups in a can
 1.  Should crush 1-3 cups at a time.
 1.  Cost of the machine should not exceed Rs.8000.
 1.  The machine must be built within 4 to 5 months.
+1.  Time taken to crush the cups should be 5-10 seconds.
 
 # Problem definition version 1.2
 Design a cup crushing machine which crushes used plastic and paper cups in a canteen. The machine should be automatic,portable,cost efficient and user friendly.The machine must crush 1-3 cups at a time,cost of the machine should not exceed Rs.8000 and the machine must be built within 4 to 5 months.
