@@ -19,7 +19,7 @@ A Crushing device holds material between two parallel or tangent solid surfaces,
 ![](https://5.imimg.com/data5/MR/AO/MY-41203889/paper-cup-wastage-crusher-500x500.jpg)
 
 ## Hydraulic Press
-https://cdn.instructables.com/F9D/EGA1/JSEZ2DV3/F9DEGA1JSEZ2DV3.LARGE.jpg?auto=webp&width=1024&height=1024&fit=bounds
+https://user-images.githubusercontent.com/54404469/64133645-55b33400-cdf5-11e9-8605-a4c5f3be81e7.png
 
 ## *Arduino Powered Dixie Cup Crusher
 ![](https://cdn.instructables.com/F45/GM0D/IWCFE010/F45GM0DIWCFE010.LARGE.jpg?auto=webp&width=1024&height=1024&fit=bounds)
