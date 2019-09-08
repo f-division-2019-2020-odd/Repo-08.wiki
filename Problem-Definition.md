@@ -55,7 +55,7 @@ Design a cup crushing machine which crushes used plastic and paper cups in a can
 1.  Should crush 1-3 cups at a time.
 1.  Cost of the machine should be within Rs.5000.
 1.  The machine must be built within 4 months.
-1.  Time taken to crush the cups should be in 5-10 seconds.
+1.  Time taken to crush the cups should be 5-10 seconds.
 1.  Cannot crush all kinds of cups.
 
 # Problem definition version 1.2
