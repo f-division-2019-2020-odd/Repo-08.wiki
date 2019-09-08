@@ -45,7 +45,7 @@ Rank of objectives in order of decreasing value of importance:-
 Based on information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows.
 
 # Problem definition version 1.1
-Design a cup crushing machine which crushes used plastic and paper cups in a canteen. The machine should be automatic, portable, cost efficient and user friendly.
+Design a cup crushing machine which crushes used plastic and paper cups in a canteen. The machine should be automatic, portable, cost effective and non lethal. It should even be applicable for long term usage.
 
 
 
@@ -59,7 +59,7 @@ Design a cup crushing machine which crushes used plastic and paper cups in a can
 1.  Cannot crush all kinds of cups.
 
 # Problem definition version 1.2
-Design a cup crushing machine which crushes used plastic and paper cups in a canteen. The machine should be automatic,portable,cost efficient and user friendly.The machine must crush 1-3 cups at a time, cost of the machine should be within Rs.5000 and the machine must be built within 4 months.
+Design a cup crushing machine which crushes used plastic and paper cups in a canteen. The machine should be automatic,portable,cost effective and non lethal.The machine must crush 1-3 cups at a time, cost of the machine should be within Rs.5000 and the machine must be built within 4 months.
 
 
 ## 1.3 Establish functions
@@ -67,10 +67,10 @@ Design a cup crushing machine which crushes used plastic and paper cups in a can
 1.  Makes a beep or buzzer sound to alert the user.
 1.  The cups should be automatically placed in the machine.
 1.  Powered by battery as well as electricity.
-1.  Dispensing the crushed cups in the dispenser.
+1.  Dispenses the crushed cups into the trash can.
 1.  Use of sensors to detect the presence of cups and initiate the process of crushing.
 1.  Should display the number of cups crushed.
 
 # Problem definition version 1.3
-Design a cup crushing machine which crushes used plastic and paper cups in a canteen. The machine should be automatic,portable,cost efficient and user friendly.The machine must crush 1-3 cups at a time,cost of the machine should be within Rs.5000 and the machine must be built within 4 months.The machine must crush the cups, alert the user with buzzer or beep, intake of cups, dispensing the cups in the dispenser.
+Design a cup crushing machine which crushes used plastic and paper cups in a canteen. The machine should be automatic,portable,cost effective and non lethal.The machine must crush 1-3 cups at a time, cost of the machine should be within Rs.5000 and the machine must be built within 4 months.The machine must alert the user with buzzer or beep sound, dispense the cups into the trash can. The machine must be powered by a battery as well as electricity and should even display the number of cups crushed.
 
