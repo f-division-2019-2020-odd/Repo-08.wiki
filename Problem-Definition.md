@@ -10,6 +10,7 @@
 |8|What should be the time taken to crush the cups?|5-10 seconds|Constraint|
 |9|What should be used for the power supply, battery(DC) or electricity(AC)?|Both|Function|
 |10|Alerts the number of cups crushed?|Yes|Function|
+|11|Your machine should be portable or not?|Yes,it should be portable|Objective|
 
 ## 1.1 Objective 
 1. Cost effective
