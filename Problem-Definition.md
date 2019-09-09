@@ -1,16 +1,15 @@
 |Sl no.|Questions such as|Requirements|Objective,Function,Constraint|
 |--|--|--|--|
 |1|What task should your machine perform?|It should crush cups|Function|
-|2|What should be the size of your machine?|Portable|Objective|
-|3|Is it for a long term usage or short term?|Long term|Objective|
-|4|How many cups should your machine crush at a time?|1- 3 cups|Constraint|
-|5|How do you want the machine to alert the user?|With a beep or buzzer sound|Function|
-|6|Which kind of cups should your machine crush?|Plastic and paper cups|Objective|
-|7|Automatic, semiautomatic or manual working?|Automatic|Objective|
-|8|What should be the time limit for the machine to be built?|Within 4 months|Constraint| 
-|9|What should be the time taken to crush the cups?|5-10 seconds|Constraint|
-|10|What should be used for the power supply, battery(DC) or electricity(AC)?|Both|Function|
-|11|Alerts the number of cups crushed?|Yes|Function|
+|2|Is it for a long term usage or short term?|Long term|Objective|
+|3|How many cups should your machine crush at a time?|1- 3 cups|Constraint|
+|4|How do you want the machine to alert the user?|With a beep or buzzer sound|Function|
+|5|Which kind of cups should your machine crush?|Plastic and paper cups|Objective|
+|6|Automatic, semiautomatic or manual working?|Automatic|Objective|
+|7|What should be the time limit for the machine to be built?|Within 4 months|Constraint| 
+|8|What should be the time taken to crush the cups?|5-10 seconds|Constraint|
+|9|What should be used for the power supply, battery(DC) or electricity(AC)?|Both|Function|
+|10|Alerts the number of cups crushed?|Yes|Function|
 
 ## 1.1 Objective 
 1. Cost effective
