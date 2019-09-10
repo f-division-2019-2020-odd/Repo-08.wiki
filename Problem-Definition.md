@@ -9,7 +9,7 @@
 |7|What should be the time limit for the machine to be built?|Within 4 months|Constraint| 
 |8|What should be the time taken to crush the cups?|5-10 seconds|Constraint|
 |9|What should be used for the power supply, battery(DC) or electricity(AC)?|Both|Function|
-|10|Alerts the number of cups crushed?|Yes|Function|
+|10|Should it display the  number of cups crushed?|Yes|Function|
 |11|Your machine should be portable or not?|Yes,it should be portable|Objective|
 |12|What do you say about safety of machine?|it must be safe for workers|Objective|
 ## 1.1 Objective 
@@ -68,8 +68,8 @@ Design a cost effective cup crushing machine which has safety measures installed
 1.  Powered by battery(AC) as well as electricity(DC).
 1.  Dispenses the crushed cups into the trash can.
 1.  Use of sensors to detect the presence of cups and initiate the process of crushing.
-1.  Should alert the number of cups crushed.
+1.  Should display the number of cups crushed.
 
 # Problem definition version 1.3
-Design a cost effective cup crushing machine which has safety measures installed in it,the machine should be automatic and portable.The machine must crush 1-3 cups at a time, cost of the machine should be within Rs.8000 and the machine must be built within 4 months.The machine must alert the user with buzzer or beep sound, dispense the cups into the trash can. The machine must be powered by a battery as well as electricity and should even alert the number of cups crushed.
+Design a cost effective cup crushing machine which has safety measures installed in it,the machine should be automatic and portable.The machine must crush 1-3 cups at a time, cost of the machine should be within Rs.8000 and the machine must be built within 4 months.The machine must alert the user with buzzer or beep sound, dispense the cups into the trash can. The machine must be powered by a battery as well as electricity and should even display the number of cups crushed.
 
