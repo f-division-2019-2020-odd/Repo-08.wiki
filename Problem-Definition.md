@@ -20,7 +20,6 @@
 1. Should be applicable for long term usage.
 1. Should be safe to use.
 
-
 ## 1.2 Pair wise comparison Chart(PCC) 
 Priority  among various objectives is set through and then the scores are been calculated.
 
