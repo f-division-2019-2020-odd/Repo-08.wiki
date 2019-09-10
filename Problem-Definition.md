@@ -11,7 +11,7 @@
 |9|What should be used for the power supply, battery(DC) or electricity(AC)?|Both|Function|
 |10|Should it display the  number of cups crushed?|Yes|Function|
 |11|Your machine should be portable or not?|Yes,it should be portable|Objective|
-|12|What do you say about safety of machine?|it must be safe for workers|Objective|
+|12|What do you say about safety of machine?|it must be safe for the user|Objective|
 ## 1.1 Objective 
 1. Cost effective
 1. Automatic
