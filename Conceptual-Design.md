@@ -8,9 +8,9 @@ List the inputs,outputs of the system and represent black box model.
 |Data|Data(alert)|
 |Material|Material(crushed cups)|
 
-Black box model
+## Blackbox Model
 ## Functions of the system
-
+1. 
 
 
 
