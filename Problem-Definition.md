@@ -10,7 +10,7 @@
 |8|What should be the time taken to crush the cups?|5-10 seconds|Constraint|
 |9|Should it display the  number of cups crushed?|Yes|Function|
 |10|Your machine should be portable or not?|Yes, it should be portable|Objective|
-|11What do you say about safety of machine?|it must be safe for the user|Objective|
+|11|What do you say about safety of machine?|it must be safe for the user|Objective|
 ## 1.1 Objective 
 1. Cost effective
 1. Automatic-The machine must sense the presence of cups.
