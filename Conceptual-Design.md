@@ -9,7 +9,7 @@ List the inputs,outputs of the system and represent black box model.
 |Material|Material(crushed cups)|
 
 Black box model
-![](.jpeg)
+## Functions of the system
 
 
 
