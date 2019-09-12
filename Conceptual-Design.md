@@ -17,6 +17,8 @@ List the inputs,outputs of the system and represent black box model.
 1. It should dispense the crushed cups into the trash can.
 
 ## Function Tree:
+## Morphological chart
+|---|---|---|---|
 
 
 
