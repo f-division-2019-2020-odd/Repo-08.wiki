@@ -18,8 +18,12 @@ List the inputs,outputs of the system and represent black box model.
 
 ## Function Tree:
 ## Morphological chart
+|Functions|Mean1|Mean2|Mean3|
 |---|---|---|---|
-
+|Placing of cups|Hopper|Robotic arm|Conveyor Belt|
+|Alert to the user|Buzzer|LED||
+|Displaying the number of cups crushed|LCD|SSD|Digital light processing|
+|Dispensing of the crushed cups|Sleeve plate|Horizontally moving piston| 
 
 
 
