@@ -8,7 +8,7 @@
 |6|Automatic, semiautomatic or manual working?|Automatic|Objective|
 |7|What should be the time limit for the machine to be built?|Within 4 months|Constraint| 
 |8|What should be the time taken to crush the cups?|5-10 seconds|Constraint|
-|9|Should it display the  number of cups crushed?|Yes|Function|
+|9|Should it indicate the  number of cups crushed?|Yes|Function|
 |10|Your machine should be portable or not?|Yes, it should be portable|Objective|
 |11|What do you say about safety of machine?|it must be safe for the user|Objective|
 ## 1.1 Objective 
