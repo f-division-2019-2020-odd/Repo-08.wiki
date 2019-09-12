@@ -4,9 +4,9 @@ List the inputs,outputs of the system and represent black box model.
 
 |Inputs|Outputs|
 |---|---|
-|Energy|Mechanical,heat,sound energy|
+|Energy|Mechanical, heat, sound energy|
 |Data|Data(alert)|
-`|Material|Material(crushed cups)|`
+|Material|Material(crushed cups)|`
 
 ## Black box Model:
 ## Functions of the system:
