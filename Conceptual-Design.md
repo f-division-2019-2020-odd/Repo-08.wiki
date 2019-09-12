@@ -8,7 +8,7 @@ List the inputs,outputs of the system and represent black box model.
 |Data|Data(alert)|
 `|Material|Material(crushed cups)|`
 
-## Blackbox Model:
+## Black box Model:
 ## Functions of the system:
 1. It should crush cups.
 1. It should alert the user with a beep or buzzer sound.
