@@ -6,7 +6,7 @@ List the inputs,outputs of the system and represent black box model.
 |---|---|
 |Energy|Mechanical, heat, sound energy|
 |Data|Data(alert)|
-|Material|Material(crushed cups)|`
+|Material|Material(crushed cups)|
 
 ## Black box Model: 
 ![Black Box](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/Black%20Box.jpg)
