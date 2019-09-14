@@ -32,7 +32,7 @@ Design a cost effective cup crushing machine which has safety measures installed
 |Indication of the crushed cups|Sleeve plate|Horizontally moving piston| 
 
 
-
+![picture1](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/WhatsApp%20Image%202019-09-12%20at%205.57.27%20PM.jpeg)
 
 
 
