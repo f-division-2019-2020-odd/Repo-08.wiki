@@ -29,7 +29,7 @@ Design a cost effective cup crushing machine which has safety measures installed
 ## Morphological chart
 |Functions|Mean1|Mean2|Mean3|
 |---|---|---|---|
-|Ways of crushing the cups|Roller spikes|crushing plate||
+|Ways of crushing the cups|![roller](https://media.glamour.com/photos/5695a0cb93ef4b09520da1a4/master/w_1600%2Cc_limit/beauty-blogs-girls-in-the-beauty-department-2011-08-16-0816-dermaroller_bd.jpg)|![plate](https://www.millercarbide.com/wp-content/uploads/2018/12/jaw-plate-7-1.jpg)||
 |Placing of cups|![hopper](https://homercityautomation.com/wp-content/uploads/2015/02/PFM.png)|![arm](https://www.trossenrobotics.com/Shared/Images/Product/PincherX-150-Robot-Arm/pin150_1.jpg)|![roller](https://images.kogan.com/image/fetch/s--TTqmP2dU--/b_white,c_pad,f_auto,h_502,q_auto:good,w_753/https://assets.kogan.com/files/product/FSEVHFROLXX/FSEVHFROLLA_1.jpg)|
 |Alert to the user|![buzzer](https://cdn.shopify.com/s/files/1/2640/3158/products/Squishy-Circuits_Mechanical-Buzzer.jpg?v=1525723120)|![led](https://cdn-shop.adafruit.com/1200x900/297-00.jpg)|![display](https://www.researchgate.net/profile/Koteswara_Rao_Vaddempudi/publication/317342064/figure/fig8/AS:519670359101444@1500910476314/Alert-Message-on-VAWS-when-Approach-Vehicle-is-Back-to-the-Main-Vehicle.png)|
 |Displaying the number|![lcd](https://potentiallabs.com/cart/image/cache/catalog/Oct-2018%20components/lcdi2c2-800x800.jpg)|![ssd](https://cdn-shop.adafruit.com/1200x900/865-00.jpg)||
