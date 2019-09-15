@@ -1,6 +1,6 @@
  ## Problem defination:
 
-Design a cost effective cup crushing machine which has safety measures installed in it,the machine should be automatic and portable.The machine must crush 1-3 cups at a time, cost of the machine should be within Rs.8000 and the machine must be built within 4 months.The machine must alert the user with buzzer or beep sound, dispense the cups into the trash can. The machine must be powered by a battery as well as electricity and should even display the number of cups crushed.
+Design a cost effective cup crushing machine which has safety measures installed in it,the machine should be automatic and portable.The machine must crush 1-3 cups at a time, cost of the machine should be within the custmers reach.The machine must alert the user, dispense the cups into the trash can. The machine must be powered by a battery as well as electricity and should even display the number of cups crushed.
 
 
 ## List of Inputs and Outputs
