@@ -56,7 +56,7 @@ Design a cost effective machine which crushes paper and plastic cups, has safety
 
 
 # Problem definition version 1.2
-Design a cost effective cup crushing machine which is automatic, portable and safe to use.The machine must crush 1-3 cups at a time, cost of the machine should be within Rs.8000 and the machine must be built within 4 months.
+Design a cost effective cup crushing machine which is automatic, portable and safe to use.The machine must crush 1-3 cups at a time, cost of the machine should reach c and the machine must be built within 4 months.
 
 
 ## 1.3 Establish functions
