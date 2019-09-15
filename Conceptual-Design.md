@@ -31,12 +31,17 @@ Design a cost effective cup crushing machine which has safety measures installed
 |Displaying the number of cups crushed|LCD|SSD|Digital light processing|
 |Indication of the crushed cups|Sleeve plate|Horizontally moving piston| 
 
+# CONCEPTUAL DESIGNS
 
+Design1
 ![picture1](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/WhatsApp%20Image%202019-09-12%20at%205.57.27%20PM.jpeg)
 
+Design2
 ![picture2](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/WhatsApp%20Image%202019-09-12%20at%205.57.30%20PM.jpeg)
 
-
+Design3
 ![picture3](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/WhatsApp%20Image%202019-09-13%20at%207.00.07%20AM%20(1).jpeg)
 
+Design4
+![picture4](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/WhatsApp%20Image%202019-09-12%20at%207.36.25%20PM.jpeg)
 
