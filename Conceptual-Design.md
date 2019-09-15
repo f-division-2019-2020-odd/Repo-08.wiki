@@ -29,7 +29,7 @@ Design a cost effective cup crushing machine which has safety measures installed
 |Placing of cups|Hopper|Robotic arm|Conveyor Belt|
 |Alert to the user|Buzzer|LED||
 |Displaying the number of cups crushed|LCD|SSD|Digital light processing|
-|Indication of the crushed cups|Sleeve plate|Horizontally moving piston| 
+|Dispensing of cups|Sleeve plate|Horizontally moving piston| 
 
 # CONCEPTUAL DESIGNS
 
