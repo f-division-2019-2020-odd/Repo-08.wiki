@@ -30,7 +30,7 @@ Design a cost effective cup crushing machine which has safety measures installed
 |Functions|Mean1|Mean2|Mean3|
 |---|---|---|---|
 |Placing of cups|Hopper|Robotic arm|Conveyor Belt|
-|Alert to the user|Buzzer|LED||
+|Alert to the user|![buzzer](https://cdn.shopify.com/s/files/1/2640/3158/products/Squishy-Circuits_Mechanical-Buzzer.jpg?v=1525723120)|![led](https://cdn-shop.adafruit.com/1200x900/297-00.jpg)|![display](https://www.researchgate.net/profile/Koteswara_Rao_Vaddempudi/publication/317342064/figure/fig8/AS:519670359101444@1500910476314/Alert-Message-on-VAWS-when-Approach-Vehicle-is-Back-to-the-Main-Vehicle.png)|
 |Displaying the number of cups crushed|LCD|SSD|Digital light processing|
 |Dispensing of cups|Sleeve plate|Horizontally moving piston| 
 
