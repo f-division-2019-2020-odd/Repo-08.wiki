@@ -3,14 +3,13 @@
 |1|What task should your machine perform?|It should crush cups|Function|
 |2|Is it for a long term usage or short term?|Long term|Objective|
 |3|How many cups should your machine crush at a time?|1- 3 cups|Constraint|
-|4|How do you want the machine to alert the user?|With a beep or buzzer sound|Function|
+|4|Interaction between machine and user?|Alerting the user |Function|
 |5|Which kind of cups should your machine crush?|Plastic and paper cups|Objective|
 |6|Automatic, semiautomatic or manual working?|Automatic|Objective|
-|7|What should be the time limit for the machine to be built?|Within 4 months|Constraint| 
-|8|What should be the time taken to crush the cups?|5-10 seconds|Constraint|
-|9|Should it indicate the  number of cups crushed?|Yes|Function|
-|10|Your machine should be portable or not?|Yes, it should be portable|Objective|
-|11|What do you say about safety of machine?|it must be safe for the user|Objective|
+|7|What should be the time taken to crush the cups?|Within 5 to 10 seconds|Constraint|
+|8|Should it indicate the  number of cups crushed?|Yes|Function|
+|9|Your machine should be portable or not?|Yes, it should be portable|Objective|
+|10|What do you say about safety of machine?|it must be safe for the user|Objective|
 ## 1.1 Objective 
 1. Cost effective
 1. Automatic-The machine must sense the presence of cups.
