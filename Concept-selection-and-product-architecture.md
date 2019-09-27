@@ -19,7 +19,7 @@ Below are the identifed and prioritized objectives.
 
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |---|---|---|---|---|
-|Cost effective||
+|Cost effective||D
 |Automatic||D
 |Safety||D
 |Rugged||D
