@@ -26,4 +26,8 @@ Below are the identifed and prioritized objectives.
 |Portable||D|+
 |+Score||+|4
 |-Score||-|1
-|Total||0|3
+|Total||0|3 
+
+|Design idea no.| Objective|Justification|
+|---|---|---|
+|3|||
