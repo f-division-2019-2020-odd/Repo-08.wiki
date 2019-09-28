@@ -29,7 +29,7 @@ Below are the identifed and prioritized objectives.
 |Total||0|3 
 
 
-Justifications:
+# Justifications:
 
 |Design idea no.| Objective|Score given|Justification|
 |---|---|---|---|
@@ -41,11 +41,11 @@ Justifications:
 
 |Design idea no.| Objective|Score given|Justification|
 |---|---|---|---|
-||Cost effective||
-||Automatic||
-||Safety||
-||Rugged||
-||Portable||
+| 3|Cost effective| +|Because it has a piston which crushes as well as the dispenses the cups; separate dispenser is not required.
+||Automatic| +|
+||Safety| +|
+||Rugged| -|
+||Portable| +|
 
 |Design idea no.| Objective|Score given|Justification|
 |---|---|---|---|
