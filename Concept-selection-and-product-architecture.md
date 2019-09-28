@@ -28,6 +28,7 @@ Below are the identifed and prioritized objectives.
 |-Score||-|1
 |Total||0|3 
 
-|Design idea no.| Objective|Justification|
-|---|---|---|
-|3|||
+|Design idea no.| Objective|Score given|Justification|
+|---|---|---|---|
+||Auto|||
+||
