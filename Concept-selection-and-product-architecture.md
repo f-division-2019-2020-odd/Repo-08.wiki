@@ -28,7 +28,35 @@ Below are the identifed and prioritized objectives.
 |-Score||-|1
 |Total||0|3 
 
+Justifications:
 |Design idea no.| Objective|Score given|Justification|
 |---|---|---|---|
-||Auto|||
-||
+||Cost effective||
+||Automatic||
+||Safety||
+||Rugged||
+||Portable||
+
+|Design idea no.| Objective|Score given|Justification|
+|---|---|---|---|
+||Cost effective||
+||Automatic||
+||Safety||
+||Rugged||
+||Portable||
+
+|Design idea no.| Objective|Score given|Justification|
+|---|---|---|---|
+||Cost effective||
+||Automatic||
+||Safety||
+||Rugged||
+||Portable||
+
+|Design idea no.| Objective|Score given|Justification|
+|---|---|---|---|
+||Cost effective||
+||Automatic||
+||Safety||
+||Rugged||
+||Portable||
