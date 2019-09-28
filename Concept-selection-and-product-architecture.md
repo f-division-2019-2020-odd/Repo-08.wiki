@@ -42,7 +42,7 @@ Below are the identifed and prioritized objectives.
 |Design idea no.| Objective|Score given|Justification|
 |---|---|---|---|
 |3 |Cost effective|+ |Because it has a piston which crushes as well as  dispenses the cups;a separate dispenser is not required.
-||Automatic|+ | The sensor senses the presence of the cups in the crushing slot and initiates the process of crushing and dispensing with the piston. There is no need of a separate device to place the cups into the crushing slot as the cups automatically roll down through the cup holder into it due to gravitational force.
+||Automatic|+ | The sensor senses the presence of the cups in the crushing slot and initiates the process of crushing and dispensing with the piston. There is no need of a separate device to place the cups into the crushing slot as the cups automatically roll down through the cup holder into the crushing slot due to gravitational force.
 ||Safety|+ |The cups automatically roll down into the crushing slot due to gravitational force. There is no need of manually placing the cups in front of the piston.
 ||Rugged|+ |It is strongly made and capable of withstanding rough handling.
 ||Portable|+ |It can be easily carried or moved from one place to another. It can even be disassembled and reassembled when necessary.
