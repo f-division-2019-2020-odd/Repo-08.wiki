@@ -44,7 +44,7 @@ Design a cost effective cup crushing machine which has safety measures installed
 ![picture2](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/WhatsApp%20Image%202019-09-12%20at%205.57.30%20PM.jpeg)
 
 ### Design3
-![picture3](blob:https://web.whatsapp.com/ba55a9a9-90f2-4fde-a033-afaeb0d73533)
+![picture3](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/WhatsApp%20Image%202019-09-28%20at%2012.52.36%20PM.jpeg?raw=true)
 
 ### Design4
 ![picture4](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/WhatsApp%20Image%202019-09-12%20at%207.36.25%20PM.jpeg)
