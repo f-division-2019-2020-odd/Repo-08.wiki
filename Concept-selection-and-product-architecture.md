@@ -34,10 +34,10 @@ Below are the identifed and prioritized objectives.
 |Design idea no.| Objective|Score given|Justification|
 |---|---|---|---|
 |01|Cost effective|-|as the structure of the working model is quiet bulk it may affect or alter the users expectation for machines cost.
-||Automatic|+|the working of the machine 
-||Safety|+|
-||Rugged|+|
-||Portable|-|
+||Automatic|+|the crushing of the cups in the machine can be controlled using sensors; and the machine can crush cups both horizontal moving piston and through rollers.
+||Safety|+| the machine has well built safety measures in consideration to the placing ,crushing and dispensing of the cups.
+||Rugged|+|the machine is built in such a way that it can withstand rough usage,wearing and tearing procedures and has a long duration of working.
+||Portable|-|as the machine is heavy it is quite difficult for it's movement on the daily basis.
 
 |Design idea no.| Objective|Score given|Justification|
 |---|---|---|---|
@@ -49,8 +49,8 @@ Below are the identifed and prioritized objectives.
 
 |Design idea no.| Objective|Score given|Justification|
 |---|---|---|---|
-||Cost effective||
-||Automatic||
-||Safety||
-||Rugged||
-||Portable||
+|04|Cost effective|+|this present model is affordable according to the user requirements; the overall construction of the model is based on the commonly used principles.
+||Automatic|+|the shown model can work on the of sensors to sense the number of cups crushed and in the automatic detection of the presence of cup.
+||Safety|-|the presented model has quite violated the simple rules of safety such as the method of placing the cups.
+||Rugged|+|the machine is capable at the time of heavy usage and through rough methods as it uses vertically moving piston for crushing of cups and horizontally moving piston for dispensing of crushed cups.
+||Portable|+|the model can be easily transported from one position to other as the easily moving ball bearing are used in place of wheels.
