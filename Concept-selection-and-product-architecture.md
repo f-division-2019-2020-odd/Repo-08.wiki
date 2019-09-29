@@ -19,14 +19,14 @@ Below are the identifed and prioritized objectives.
 
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |---|---|---|---|---|
-|Cost effective||D|+|+|
-|Automatic||D|+||+|+|
-|Safety||D|+||-|-|
-|Rugged||D|+||-|+|
-|Portable||D|+||-|
-|+Score||+|5|3|
-|-Score||-|0|2|
-|Total||0|5|5|
+|Cost effective|+|D|+|+|
+|Automatic|+|D|+|+|
+|Safety|+|D|+|-|
+|Rugged|+|D|+|-|
+|Portable|-|D|+|-|
+|+Score|4|0|5|3|
+|-Score|1|0|0|2|
+|Total|5|0|5|5|
 
 
 # Justifications:
