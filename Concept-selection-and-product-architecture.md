@@ -65,6 +65,14 @@ According to the pugh chart the model that has been selected is DESIGN NO.03
 
 ![GLASS BOX 2](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/GLASS%20BOX%202.jpg)
 
+## Identified list of subsystem
+|Sl.no|Sub system|
+|--|--|
+|1|User input|
+|2|Notification to the user|
+|3|Crushing  and dispensing|
+
+
 # System interaction details table(for all subsystems)
 Interaction details
 
