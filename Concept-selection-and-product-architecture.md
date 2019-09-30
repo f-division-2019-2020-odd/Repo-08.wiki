@@ -80,5 +80,7 @@ Material interactions: Solids, there is no change in the state from one subsyste
 
 Energy interactions: Electric energy, in the process of crushing of cups electrical energy is converted to mechanical energy. Rotational motion of the motor is converted into transnational motion in the piston.
 
-Data interactions: Signals ( displaying the number of cups crushed, alerting the user , crushing and dispensing of crushed cups). Energies that must be processed  
+Data interactions: Signals ( displaying the number of cups crushed, alerting the user , crushing and dispensing of cups) that must be processed from one subsystem to the next.
+
+Spatial 
 
