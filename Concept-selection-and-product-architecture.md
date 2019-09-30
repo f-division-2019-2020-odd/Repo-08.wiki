@@ -55,7 +55,7 @@ Below are the identifed and prioritized objectives.
 ||Rugged|+|the machine is capable at the time of heavy usage and through rough methods as it uses vertically moving piston for crushing of cups and horizontally moving piston for dispensing of crushed cups.
 ||Portable|+|the model can be easily transported from one position to other as the easily moving ball bearing are used in place of wheels.
 
-****## selected design****
+## Selected Design
 
 ****According to the pugh chart the model that has been selected is DESIGN NO.03****
 
