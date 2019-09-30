@@ -60,3 +60,4 @@ Below are the identifed and prioritized objectives.
 According to the pugh chart the model that has been selected is DESIGN NO.03
 
 ![](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/WhatsApp%20Image%202019-09-28%20at%2012.52.36%20PM.jpeg?raw=true)
+
