@@ -82,7 +82,12 @@ Energy interactions: Electric energy, in the process of crushing of cups electri
 
 Data interactions: Signals ( displaying the number of cups crushed, alerting the user , crushing and dispensing of cups) that must be processed from one subsystem to the next.
 
-Spatial interactions: 
+Spatial interactions:  Geometrical dimensions, proper working of the model, tolerance to harsh conditions that must be maintained between the subsystems.
+
+### user input
+Interaction| Notification to the user| Crushing and Dispensing|
+|---|---|---|
+
 
 
 
