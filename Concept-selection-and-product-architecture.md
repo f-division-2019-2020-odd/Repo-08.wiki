@@ -87,7 +87,10 @@ Spatial interactions:  Geometrical dimensions, proper working of the model, tole
 ### user input
 Interaction| Notification to the user| Crushing and Dispensing|
 |---|---|---|
-
+Energy interaction|yes|yes|
+Data interaction|yes|
+Material interaction
+Spatial interaction
 
 
 
