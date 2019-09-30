@@ -88,10 +88,28 @@ Spatial interactions:  Geometrical dimensions, proper working of the model, tole
 Interaction| Notification to the user| Crushing and Dispensing|
 |---|---|---|
 Energy interaction|yes|yes|
-Data interaction|yes|
-Material interaction
-Spatial interaction
+Data interaction|yes|yes|
+Material interaction|yes|No|
+Spatial interaction|yes|yes|
 
+In the prototype of the given machine electrical energy has been converted to the mechanical energy as in the form of moving piston through which cups can be crushed a minimum of 2-3 staked cups can be crushed in the same interval of time after the cup is crushed due to its reduction in size it passes easily through the small space given which is connected directly to the dispensor. All the subsystems are spatially interconnected to eachother.
 
+### Notification to the user
+|Interaction| User input| crushing and dispensing|
+|---|---|---|
+Energy interaction|
+Data interaction|No|yes|
+Material interaction|
+spatial interaction|
 
+In the model there is no interaction between the user and in the displaying of number of cups crushed.To check whether the cup has been crushed and the statics is looked after by the sensor which is situated near the dispensor .
 
+### Crushing and dispensing
+|Interaction| User input| Notification to the user|
+|---|---|---|
+Energy interaction|No|yes|
+Data interaction|No|
+Material interaction|
+spatial interaction| 
+
+To notify the user about the completion of process after there cup has been crushed 
