@@ -26,7 +26,7 @@ Below are the identifed and prioritized objectives.
 |Portable|-|D|+|+|
 |+Score|3|0|5|4|
 |-Score|2|0|0|1|
-|Total|3|0|5|3|
+|Total|1|0|5|3|
 
 
 # Justifications:
