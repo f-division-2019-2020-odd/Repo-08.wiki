@@ -20,7 +20,7 @@ Design a cost effective cup crushing machine which has safety measures installed
 1. It should dispense the crushed cups into the trash can.
 
 ## Function Tree
-![function2](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/FUNCTION%202.jpg)
+![function tree](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/FUNCTION5-page0001.jpg)
 
 
 
