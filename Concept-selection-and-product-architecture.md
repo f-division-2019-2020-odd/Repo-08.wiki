@@ -62,8 +62,7 @@ Below are the identifed and prioritized objectives.
 ![](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/WhatsApp%20Image%202019-09-28%20at%2012.52.36%20PM.jpeg?raw=true)
 
 ### Clustering of sub-function and functions in to sub system in glass box/function tree.
-
-![GLASS BOX 2](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/GLASS%20BOX%202.jpg)
+![Glass box](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/FUNCTION4-page0001.jpg)
 
 ## Identified list of subsystem
 |Sl. no|Sub system|
