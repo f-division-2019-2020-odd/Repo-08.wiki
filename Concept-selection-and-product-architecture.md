@@ -97,10 +97,10 @@ In the prototype of the given machine electrical energy has been converted to th
 ### Notification to the user
 |Interaction| User input| crushing and dispensing|
 |---|---|---|
-Energy interaction|
+Energy interaction|No|Yes|
 Data interaction|No|yes|
-Material interaction|
-spatial interaction|
+Material interaction|Yes|Yes|
+Spatial interaction|No|Yes|
 
 In the model there is no interaction between the user and in the displaying of number of cups crushed.To check whether the cup has been crushed and the statics is looked after by the sensor which is situated near the dispensor .
 
@@ -108,8 +108,8 @@ In the model there is no interaction between the user and in the displaying of n
 |Interaction| User input| Notification to the user|
 |---|---|---|
 Energy interaction|No|yes|
-Data interaction|No|
-Material interaction|
-spatial interaction| 
+Data interaction|No|Yes|
+Material interaction|Yes|No|
+spatial interaction|No|No| 
 
 To notify the user about the completion of process after there cup has been crushed 
