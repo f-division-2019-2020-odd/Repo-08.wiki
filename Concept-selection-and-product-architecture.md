@@ -15,7 +15,7 @@ Below are the identifed and prioritized objectives.
 |Safety|3|
 |Rugged|2|
 
-## PUGGH CHART
+## PUGH CHART
 
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |---|---|---|---|---|
@@ -67,9 +67,9 @@ Below are the identifed and prioritized objectives.
 ## Identified list of subsystem
 |Sl. no|Sub system|
 |--|--|
-|1|User input|
+|1|Sensor|
 |2|Notification to the user|
-|3|Crushing  and dispensing|
+|3|Crushing of cups|
 
 
 # System interaction details table(for all subsystems)
@@ -83,8 +83,8 @@ Data interactions: Signals ( displaying the number of cups crushed, alerting the
 
 Spatial interactions:  Geometrical dimensions, proper working of the model, tolerance to harsh conditions that must be maintained between the subsystems.
 
-### user input
-Interaction| Notification to the user| Crushing and Dispensing|
+### Sensor
+Interaction| Notification to the user| Crushing of cups|
 |---|---|---|
 Energy interaction|yes|yes|
 Data interaction|yes|yes|
@@ -94,7 +94,7 @@ Spatial interaction|yes|yes|
 In the prototype of the given machine electrical energy has been converted to the mechanical energy as in the form of moving piston through which cups can be crushed a minimum of 2-3 staked cups can be crushed in the same interval of time after the cup is crushed due to its reduction in size it passes easily through the small space given which is connected directly to the dispensor. All the subsystems are spatially interconnected to eachother.
 
 ### Notification to the user
-|Interaction| User input| crushing and dispensing|
+|Interaction| Sensor| crushing of cups|
 |---|---|---|
 Energy interaction|No|Yes|
 Data interaction|No|yes|
@@ -103,8 +103,8 @@ Spatial interaction|No|Yes|
 
 In the model there is no interaction between the user and in the displaying of number of cups crushed.To check whether the cup has been crushed and the statics is looked after by the sensor which is situated near the dispensor .
 
-### Crushing and dispensing
-|Interaction| User input| Notification to the user|
+### Crushing of cups
+|Interaction| Sensor| Notification to the user|
 |---|---|---|
 Energy interaction|No|yes|
 Data interaction|No|Yes|
