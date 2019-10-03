@@ -1,4 +1,7 @@
-### COMPONENT HIERARCHIC
+### COMPONENT HIERARCHIC:-
+(list of materials using and cost offerd for them.) 
+
+
 |sl,no|materials|cost(in rupees)|
 |---|---|---|
 |1|DC motor|155|
