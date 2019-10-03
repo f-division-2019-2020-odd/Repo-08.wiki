@@ -91,7 +91,7 @@ Data interaction|yes|yes|
 Material interaction|yes|No|
 Spatial interaction|yes|yes|
 
-In the prototype of the given machine electrical energy has been converted to the mechanical energy as in the form of moving piston through which cups can be crushed a minimum of 2-3 staked cups can be crushed in the same interval of time after the cup is crushed due to its reduction in size it passes easily through the small space given which is connected directly to the dispensor. All the subsystems are spatially interconnected to eachother.
+In the prototype of the given machine electrical energy has been converted to the mechanical energy as in the form of moving piston through which cups can be crushed a minimum of 2-3 staked cups can be crushed in the same interval of time . The machine automatically turns on as cups pass through the sensor which detects presence of cup and activates it's working .after the cup is crushed due to its reduction in size it passes easily through the small space given which is connected directly to the dispensor. All the subsystems are spatially interconnected to eachother.
 
 ### Notification to the user
 |Interaction| Sensor| crushing of cups|
@@ -101,7 +101,7 @@ Data interaction|No|yes|
 Material interaction|Yes|Yes|
 Spatial interaction|No|Yes|
 
-In the model there is no interaction between the user and in the displaying of number of cups crushed.To check whether the cup has been crushed and the statics is looked after by the sensor which is situated near the dispensor .
+In the model there is  interaction between the sensor(which helps in the activation of machine) and in the displaying of number of cups crushed.To check whether the cup has been crushed and the statics is looked after by the sensor which is situated near the dispensor .
 
 ### Crushing of cups
 |Interaction| Sensor| Notification to the user|
@@ -111,4 +111,4 @@ Data interaction|No|Yes|
 Material interaction|Yes|No|
 spatial interaction|No|No| 
 
-To notify the user about the completion of process after there cup has been crushed 
+To notify the user about the completion of process after there cup has been crushed it displays the number of cups crushed.
