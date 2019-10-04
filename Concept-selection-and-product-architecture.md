@@ -62,7 +62,7 @@ Below are the identifed and prioritized objectives.
 ![](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/885d21a2-f575-4da5-9d3b-93ee4596b68b.jfif)
 
 ### Clustering of sub-function and functions in to sub system in glass box/function tree.
-![Glass box](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/FUNCTION4-page0001.jpg)
+![](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/sub%20system%20chart.png?raw=true)
 
 ## Identified list of subsystem
 |Sl. no|Sub system|
