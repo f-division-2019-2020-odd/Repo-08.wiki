@@ -63,7 +63,7 @@ Design a cost effective cup crushing machine which is automatic, portable and sa
 1.  Makes a beep or buzzer sound to alert the user.
 1.  The cups should be automatically placed in the machine.
 1.  Dispenses the crushed cups into the trash can.
-1.  Use of sensors to detect the presence of cups and initiate the process of crushing.
+1.  Detect the presence of cups and initiate the process of crushing.
 1.  Should display the number of cups crushed.
 
 # Problem definition version 1.3
