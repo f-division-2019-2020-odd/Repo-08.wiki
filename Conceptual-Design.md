@@ -20,7 +20,7 @@ Design a cost effective cup crushing machine which has safety measures installed
 
 ## Function Tree
 
-
+![](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/sub%20system%20chart.png?raw=true)
 
 
 ## Glass box showing flow of inputs:
