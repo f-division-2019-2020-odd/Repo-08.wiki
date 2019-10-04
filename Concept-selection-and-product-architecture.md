@@ -119,4 +119,5 @@ As the crushed cups are being dispensed into the trash can, the sensor at the op
 |9|Wooden board|1000|
 ||Total|2885|
 
+### Geometrical Layout
 ![LAYOUT](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/IMG-20191003-WA0067.jpg)
