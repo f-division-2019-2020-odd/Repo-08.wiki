@@ -67,10 +67,8 @@ Below are the identifed and prioritized objectives.
 ## Identified list of subsystem
 |Sl. no|Sub system|
 |--|--|
-|1|Sensor|
-|2|Notification to the user|
-|3|Crushing of cups|
-
+|1|Crushing and dispensing of cups|
+|2|Count of cups|
 
 # System interaction details table(for all subsystems)
 Interaction details
@@ -83,49 +81,32 @@ Data interactions: Signals ( displaying the number of cups crushed, alerting the
 
 Spatial interactions:  Geometrical dimensions, proper working of the model, tolerance to harsh conditions that must be maintained between the subsystems.
 
-### Sensor
-Interaction| Notification to the user| Crushing of cups|
-|---|---|---|
-Energy interaction|yes|yes|
-Data interaction|yes|yes|
-Material interaction|yes|No|
-Spatial interaction|yes|yes|
-
-In the prototype of the given machine electrical energy has been converted to the mechanical energy as in the form of moving piston through which cups can be crushed a minimum of 2-3 staked cups can be crushed in the same interval of time . The machine automatically turns on as cups pass through the sensor which detects presence of cup and activates it's working .after the cup is crushed due to its reduction in size it passes easily through the small space given which is connected directly to the dispensor. All the subsystems are spatially interconnected to eachother.
-
-### Notification to the user
-|Interaction| Sensor| crushing of cups|
-|---|---|---|
-Energy interaction|No|Yes|
-Data interaction|No|yes|
-Material interaction|Yes|Yes|
-Spatial interaction|No|Yes|
-
-In the model there is  interaction between the sensor(which helps in the activation of machine) and in the displaying of number of cups crushed.To check whether the cup has been crushed and the statics is looked after by the sensor which is situated near the dispensor .
-
-### Crushing of cups
+### Crushing and dispensing of cups
 |Interaction| Sensor| Notification to the user|
 |---|---|---|
 Energy interaction|No|yes|
 Data interaction|No|Yes|
 Material interaction|Yes|No|
-spatial interaction|No|No| 
+Spatial interaction|No|No| 
 
-To notify the user about the completion of process after there cup has been crushed it displays the number of cups crushed.
+The piston of the machine  crushes the cups and even dispenses the cups right after the crushing process as the cups are even moved towards the outlet during the process of crushing itself. Hence the piston acts as the crusher as well as the dispenser.
+
+ 
+
+
 
 ## COMPONENT HIERARCHIC:-
 (list of materials using and cost offered for them.) 
 
-|sl.no|materials|cost(in rupees)|
+|Sl.no|materials|cost(in rupees)|
 |---|---|---|
 |1|DC motor|155|
 |2|IR sensor|50|
 |3|LCD Display|130|
 |4|Piston|150|
-|5|Acrylic sheet(6"x6"/3mm)|340|
-|6|aurdino mega|900|
+|5|Arduino mega|900|
 |7|steel rod|300|
-|8|steel sheet|200|
+|8|Wheel made of steel|200|
 ||||
 ||total|1925|
 
