@@ -82,22 +82,22 @@ Data interactions: Signals ( displaying the number of cups crushed, alerting the
 Spatial interactions:  Geometrical dimensions, proper working of the model, tolerance to harsh conditions that must be maintained between the subsystems.
 
 ### Crushing and dispensing of cups
-|Interaction|Crushing and dispensing of cups|
-|---|---|
-Energy interaction|Yes|
-Data interaction|No|
-Material interaction|Yes|
-Spatial interaction|No| 
+|Interaction|Crushing and dispensing of cups|Count of cups|
+|---|---|---|
+Energy interaction|Yes|No|
+Data interaction|No|Yes|
+Material interaction|Yes|Yes|
+Spatial interaction|No|No| 
 
 The piston of the machine  crushes the cups and even dispenses the cups right after the crushing process as the cups are even moved towards the outlet during the process of crushing itself. Hence the piston acts as the crusher as well as the dispenser.
 
 ### Count of cups
-|Interaction|Count of cups|
-|---|---|
-Energy interaction|No|
-Data interaction|Yes|
-Material interaction|Yes|
-Spatial interaction|No| 
+|Interaction|Count of cups|Crushing and dispensing of cups|
+|---|---|---|
+Energy interaction|No|Yes|
+Data interaction|Yes|No|
+Material interaction|Yes|Yes|
+Spatial interaction|No|No| 
 
 As the crushed cups are being dispensed into the trash can, the sensor at the opening of the of the trash can senses the cups and displays the count of cups on the display screen.
  
