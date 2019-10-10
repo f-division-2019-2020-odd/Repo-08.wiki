@@ -104,7 +104,7 @@ As the crushed cups are being dispensed into the trash can, the sensor at the op
 
 
 
-### Component hierarchy
+### Cost of components
 (list of materials using and cost offered for them.) 
 
 |Sl.no|Materials|Cost(in rupees)|
