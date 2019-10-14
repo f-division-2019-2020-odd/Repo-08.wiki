@@ -46,23 +46,27 @@ Bill of material(BOM) of subsystems
 
 
 
- ### Statistics of number of cups crushed
-   *Alert the user using led.
+##  Statistics of number of cups crushed
+   ### *Alert the user using led.
 
    ![alert](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/PHOTO-2019-10-14-22-52-56.jpg)
 
-  *Statistics of cups being crushed
+###   *Statistics of cups being crushed
 
 ![stat](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/Super%20Gaaris-Juttuli%20(1).png)
 
 
-### Flow chart of sub system
+## Flow chart of sub system
 
-1.Crushing and dispensing of cups
+### 1.Crushing and dispensing of cups
 
 
-2.Statistics of number of cups crushed
+
+
+### 2.Statistics of number of cups crushed
+
    *Alert the user using led.
+
 ![ALert flowchart](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/Flow%20chart23.jpg)
 
    *Statistics of cups being crushed.
