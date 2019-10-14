@@ -18,8 +18,9 @@
 
 
 
-Bill of material(BOM) of subsystems
-1.Crushing and dispensing
+## Bill of material(BOM) of subsystems
+
+### 1.Crushing and dispensing
 
 
 |Sl.no.|Part name|Material with which part is made of|Description|Quantity|Fabrication|
@@ -28,7 +29,7 @@ Bill of material(BOM) of subsystems
 
 
 
-2.Statistics of number of cups crushed
+## 2.Statistics of number of cups crushed
 
 |Sl.no.|Part name|Material with which part is made of|Description|Quantity|Fabrication|
 |---|---|---|---|---|---|
@@ -40,8 +41,8 @@ Bill of material(BOM) of subsystems
 
 
 ## Electronic Circuit Diagrams of Sub systems
-1.### Crushing and dispensing
 
+ ### Crushing and dispensing
 
 
 
