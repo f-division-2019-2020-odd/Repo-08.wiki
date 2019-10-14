@@ -66,3 +66,4 @@ Bill of material(BOM) of subsystems
 ![ALert flowchart](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/Flow%20chart23.jpg)
 
    *Statistics of cups being crushed.
+![display flowchart](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/Flow%20chart2.jpg)
