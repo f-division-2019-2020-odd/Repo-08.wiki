@@ -56,3 +56,10 @@ Bill of material(BOM) of subsystems
 ![stat](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/Super%20Gaaris-Juttuli%20(1).png)
 
 
+### Flow chart of sub system
+
+1.Crushing and dispensing of cups
+
+
+2.Statistics of number of cups crushed
+   *Alert the user using led.
