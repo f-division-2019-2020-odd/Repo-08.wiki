@@ -53,5 +53,6 @@ Bill of material(BOM) of subsystems
 
   *Statistics of cups being crushed
 
+![stat](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/Super%20Gaaris-Juttuli%20(1).png)
 
 
