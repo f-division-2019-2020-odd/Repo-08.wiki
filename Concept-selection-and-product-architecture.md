@@ -112,13 +112,28 @@ As the crushed cups are being dispensed into the trash can, the sensor at the op
 |1|DC motor|155|
 |2|IR sensor|50|
 |3|LCD Display|130|
-|4|Piston|150|
+|4|Piston made of plastic|100|
 |5|Arduino mega|900|
-|7|Steel rod|300|
-|8|Wheel made of steel|200|
-|9|Wooden board|1000|
-||Total|2885|
+|7|Wooden rods|100|
+|8|Wheel made of plastic|100|
+|9|Foam board|500|
+||Total|2135|
 
 
 ### Geometrical Layout
 ![](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/IMG-20191014-WA0001.jpg?raw=true)
+
+
+### Billing of materials
+
+|Sl.no|Materials|Cost(in rupees)|
+|---|---|---|
+|1|DC motor|155|
+|2|IR sensor|50|
+|3|LCD Display|130|
+|4|Piston made of plastic|100|
+|5|Arduino mega|900|
+|7|Wooden rods|100|
+|8|Wheel made of plastic|100|
+|9|Foam board|500|
+||Total|2135|
