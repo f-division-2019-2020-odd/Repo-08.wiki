@@ -59,9 +59,10 @@
 
 ## Flow chart of sub system
 
-### 1.Crushing and dispensing of cups
+## 1.Crushing and dispensing of cups
+WORKING OF DC MOTOR
 
-
+![](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/DC%20MOTOR.jpg?raw=true)
 
 
 ### 2.Statistics of number of cups crushed
