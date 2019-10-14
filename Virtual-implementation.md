@@ -11,6 +11,7 @@
 
 
 ### Statistics of number of cups crushed
+![dispensing unit](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/dispenser-page-001.jpg)
 
 
 
