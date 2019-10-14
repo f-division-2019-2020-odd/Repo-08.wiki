@@ -1,2 +1,45 @@
-### 3D model of Sub systems
+## 3D model of Sub systems
+
+### Crushing and dispensing
+
+
+
+
+
+
+
+
+
+### Statistics of number of cups crushed
+
+
+
+
+
+
+Bill of material(BOM) of subsystems
+1.Crushing and dispensing
+|Sl.no.|Part name|Material with which part is made of|Description|Quantity|Fabrication|
+|---|---|---|---|---|---|
+
+
+2.Statistics of number of cups crushed
+|Sl.no.|Part name|Material with which part is made of|Description|Quantity|Fabrication|
+|---|---|---|---|---|---|
+|1|Alert the user|LED's|5V LED|1|-|
+|2|Statistic of cups being crushed|LCD 1602|displays 2 lines of 16 characters|1|-|
+|3|Resistor|Carbon|  ohms|12|-|
+|4|Breadboard|-|Copper wires|2|-|
+|5|Potentiometer|-||-|
+
+
+## Electronic Circuit Diagrams of Sub systems
+1.### Crushing and dispensing
+
+
+
+
+
+2.### Statistics of number of cups crushed
+   *Alert the user using led
 
