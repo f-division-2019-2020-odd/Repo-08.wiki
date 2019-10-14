@@ -46,6 +46,12 @@ Bill of material(BOM) of subsystems
 
 
 
-2.### Statistics of number of cups crushed
-   *Alert the user using led
+ ### Statistics of number of cups crushed
+   *Alert the user using led.
+
+   ![alert](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/PHOTO-2019-10-14-22-52-56.jpg)
+
+  *Statistics of cups being crushed
+
+
 
