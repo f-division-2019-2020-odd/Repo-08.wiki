@@ -121,4 +121,4 @@ As the crushed cups are being dispensed into the trash can, the sensor at the op
 
 
 ### Geometrical Layout
-![LAYOUT](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/IMG-20191003-WA0067.jpg)
+![](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/IMG-20191014-WA0001.jpg?raw=true)
