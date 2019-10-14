@@ -59,7 +59,7 @@ Below are the identifed and prioritized objectives.
 
 ****According to the pugh chart the model that has been selected is DESIGN NO.03****
 
-![](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/885d21a2-f575-4da5-9d3b-93ee4596b68b.jfif)
+![](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/IMG-20191014-WA0000.jpg?raw=true)
 
 ### Clustering of sub-function and functions in to sub system in glass box/function tree.
 ![](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/002.jpg?raw=true)
