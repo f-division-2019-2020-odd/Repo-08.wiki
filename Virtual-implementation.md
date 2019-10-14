@@ -19,11 +19,16 @@
 
 Bill of material(BOM) of subsystems
 1.Crushing and dispensing
+
+
 |Sl.no.|Part name|Material with which part is made of|Description|Quantity|Fabrication|
 |---|---|---|---|---|---|
+|1||||||
+
 
 
 2.Statistics of number of cups crushed
+
 |Sl.no.|Part name|Material with which part is made of|Description|Quantity|Fabrication|
 |---|---|---|---|---|---|
 |1|Alert the user|LED's|5V LED|1|-|
