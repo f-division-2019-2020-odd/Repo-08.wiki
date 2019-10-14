@@ -63,3 +63,6 @@ Bill of material(BOM) of subsystems
 
 2.Statistics of number of cups crushed
    *Alert the user using led.
+![ALert flowchart](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/Flow%20chart23.jpg)
+
+   *Statistics of cups being crushed.
