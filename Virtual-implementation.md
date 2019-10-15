@@ -25,7 +25,8 @@
 
 |Sl.no.|Part name|Material with which part is made of|Description|Quantity|Fabrication|
 |---|---|---|---|---|---|
-|1||||||
+|1|Dc motor||30 rpm|1||
+|2|Foam board|||1|
 
 
 
