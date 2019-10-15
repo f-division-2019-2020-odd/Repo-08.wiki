@@ -1,6 +1,6 @@
  ## Problem definition:
 
-Design a cost effective cup crushing machine which has safety measures installed in it,the machine should be automatic and portable.The machine must crush 1-3 cups at a time, cost of the machine should be within the custmers reach.The machine must alert the user, dispense the cups into the trash can. The machine should even indicate the statistics of cups crushed.
+Design a cost effective cup crushing machine which is automatic, portable and safe to use.The machine should be able to crush max of 3 cups at a time, Cost of the machine should not exceed Rs4000 and the machine takes atleast of 10 secs to crush one batch of cups.The machine must detect the presence of cups and initiate the process of crushing and alert the user upon sensing the cups, dispense the cups into the trash can and should even indicate the statistics of the cups crushed.
 
 ## List of Inputs and Outputs
 
