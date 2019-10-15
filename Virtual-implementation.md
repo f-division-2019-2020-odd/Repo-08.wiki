@@ -50,7 +50,7 @@
  ### Crushing and dispensing
 
 
-
+![Crushing and dispensing](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/Screenshot%20(59).png?raw=true)
 
 ##  Statistics of number of cups crushed
    ### *Alert the user using led.
