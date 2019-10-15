@@ -25,12 +25,12 @@
 |Sl.no|Materials|Cost(in rupees)|Description|Quantity|
 |---|---|---|---|---|
 |1|DC motor|155|30 rpm|1|
-|2|Piston|100|
-|3|Arduino mega|900|
-|4|Rods|100|
-|5|Wheel|100|
-|6|Foam board|500|
-||Total||
+|2|Piston|100|Made of plastic|1|
+|3|Arduino mega|900||1|
+|4|Rods|100|Made of plastic|2|
+|5|Wheel|100|Made of plastic|1|
+|6|Foam board|500|5 mm thickness|1|
+||Total|1855|
 
 
 
