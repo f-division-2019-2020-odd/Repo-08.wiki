@@ -3,7 +3,7 @@
 ### Crushing and dispensing
 
 
-
+![Model](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/Model.PNG?raw=true)
 
 
 
