@@ -114,7 +114,7 @@ As the crushed cups are being dispensed into the trash can, the sensor at the op
 |3|LCD Display|130|
 |4|Piston made of plastic|100|
 |5|Arduino mega|900|
-|7|Wooden rods|100|
+|7|Plastic rods|100|
 |8|Wheel made of plastic|100|
 |9|Foam board|500|
 ||Total|2135|
@@ -133,7 +133,7 @@ As the crushed cups are being dispensed into the trash can, the sensor at the op
 |3|LCD Display|130|
 |4|Piston made of plastic|100|
 |5|Arduino mega|900|
-|7|Wooden rods|100|
+|7|plastic rods|100|
 |8|Wheel made of plastic|100|
 |9|Foam board|500|
 ||Total|2135|
