@@ -22,11 +22,15 @@
 
 ### 1.Crushing and dispensing
 
-
-|Sl.no.|Part name|Material with which part is made of|Description|Quantity|Fabrication|
-|---|---|---|---|---|---|
-|1|Dc motor||30 rpm|1||
-|2|Foam board|||1|
+|Sl.no|Materials|Cost(in rupees)|Description|Quantity|
+|---|---|---|---|---|
+|1|DC motor|155|30 rpm|1|
+|2|Piston|100|
+|3|Arduino mega|900|
+|4|Rods|100|
+|5|Wheel|100|
+|6|Foam board|500|
+||Total||
 
 
 
