@@ -7,6 +7,9 @@
 
 
 
+![DC MOTOR](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/dc%20motor%204-page-001.jpg)
+
+
 
 
 
