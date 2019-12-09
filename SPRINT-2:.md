@@ -15,3 +15,4 @@ Explanation: In this sprint Sub-system 1 and Sub-system 2 are two independent Su
 
 ## BUILT SUB-SYSTEM PICTURE
 
+blob:https://web.whatsapp.com/72eee58d-fe3c-429c-ba42-a0e5527ffe84
