@@ -12,3 +12,6 @@ Material interaction|No|No|
 Spatial interaction|Yes|Yes| 
 
 Explanation: In this sprint Sub-system 1 and Sub-system 2 are two independent Sub-systems. so there is no interactions. The sprint only shows the outter body covering of the prototype. And thickness of the material used while it's building.
+
+## BUILT SUB-SYSTEM PICTURE
+
