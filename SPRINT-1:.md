@@ -3,7 +3,7 @@
 The fabrication of this sub-system involves usage of plywood in the piston or crushing tool and aluminium hollow pipe as binary link between piston and motor.An 60 rpm motor is used to move the piston using crank-slider mechanism.And a 2 channel relay with 12v adapter are integrated with aurdino mega microcontroller.
 
 ## INTERACTION ASPECT DETAILS
-|Interaction|Crushing and dispensing of cups|Count of cups|
+|Interaction|Sub-system 1|Sub-system 2|
 |---|---|---|
 Energy interaction|Yes|Yes|
 Data interaction|Yes|Yes|
