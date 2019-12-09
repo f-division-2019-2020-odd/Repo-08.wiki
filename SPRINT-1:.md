@@ -3,3 +3,9 @@
 The fabrication of this sub-system involves usage of plywood in the piston or crushing tool and aluminium hollow pipe as binary link between piston and motor.An 60 rpm motor is used to move the piston using crank-slider mechanism.
 
 ## INTERACTION ASPECT DETAILS
+|Interaction|Crushing and dispensing of cups|Count of cups|
+|---|---|---|
+Energy interaction|Yes|No|
+Data interaction|No|Yes|
+Material interaction|Yes|Yes|
+Spatial interaction|No|No| 
