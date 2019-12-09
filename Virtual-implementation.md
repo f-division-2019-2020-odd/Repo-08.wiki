@@ -76,3 +76,5 @@ WORKING OF DC MOTOR
 
    *Statistics of cups being crushed.
 ![display flowchart](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/Flow%20chart2.jpg)
+### motar sizing
+![](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/WhatsApp%20Image%202019-11-25%20at%205.58.29%20PM.jpeg?raw=true)
