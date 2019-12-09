@@ -4,3 +4,9 @@ The fabrication of this sprint involves making of outter body of the prototype. 
 
 ## INTERACTION ASPECT DETAILS
 
+|Interaction|Sub-system 1|Sub-system 2|
+|---|---|---|
+Energy interaction|No|No|
+Data interaction|No|No|
+Material interaction|No|No|
+Spatial interaction|Yes|Yes| 
