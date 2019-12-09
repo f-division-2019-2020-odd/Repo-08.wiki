@@ -11,7 +11,10 @@ Material interaction|Yes|No|
 Spatial interaction|No|No| 
 
 Explanation: subsystem 1 and subsystem 2 are two dependent subsystems. so there will be interaction .Subsystem 1 will crush the cups so that it can be deformed to it's maximum limit.
-### sprint 1 picture
+
+
+## SPRINT 1:BUILT SUB-SYSTEM PICTURE
+
 ![sprint 1](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/sprint1.JPG?raw=true)
 
 ## PROGRAMME
