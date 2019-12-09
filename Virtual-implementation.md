@@ -27,12 +27,11 @@
 
 |Sl.no|Materials|Cost(in rupees)|Description|Quantity|
 |---|---|---|---|---|
-|1|DC motor|155|30 rpm|1|
+|1|DC motor|155|60 rpm|1|
 |2|Piston|100|Made of plastic|1|
 |3|Arduino mega|900||1|
 |4|Rods|100|Made of plastic|2|
-|5|Wheel|100|Made of plastic|1|
-|6|Foam board|500|5 mm thickness|1|
+|5|Foam board|500|5 mm thickness|1|
 ||Total|1855|
 
 
@@ -41,7 +40,6 @@
 
 |Sl.no.|Part name|Material with which part is made of|Description|Quantity|Fabrication|
 |---|---|---|---|---|---|
-|1|Alert the user|LED's|5V LED|1|-|
 |2|Statistic of cups being crushed|LCD 1602|displays 2 lines of 16 characters|1|-|
 |3|Resistor|Carbon|  ohms|12|-|
 |4|Breadboard|-|Copper wires|2|-|
@@ -55,10 +53,9 @@
 
 ![dc motorrrrrrrrrrrr](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/final%20dc%20motor.jpeg)
 
-##  Statistics of number of cups crushed
-   ### *Alert the user using led.
 
-   ![alert](https://github.com/f-division-2019-2020-odd/Repo-08/blob/master/PHOTO-2019-10-14-22-52-56.jpg)
+
+  
 
 ###   *Statistics of cups being crushed
 
