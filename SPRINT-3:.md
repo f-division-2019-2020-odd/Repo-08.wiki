@@ -13,6 +13,9 @@ Spatial interaction|No|No|
 
 Explanation: The Sub-system 2 will detect the presence of cup in front of it by the help of ultrasonic sensor  which sends the information to the Aurdino mega microcontroller,and through which DC motor begins to rotate after 4 complete rotations of the crankm the number of the cup crushed will be displayed on the LCD Screen and the number goes on increasing after each cup is crushed. This process keeps on continuing till the Aurdino is Reset.
 
+## BUILT SUB-SYSTEM PICTURE
+
+
 ## PROGRAMME
 
 #include<LiquidCrystal.h>
